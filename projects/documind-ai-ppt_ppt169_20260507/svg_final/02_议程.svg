@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#00ACC1" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <rect x="0" y="0" width="1280" height="4" fill="url(#heroGrad)" />
+
+  
+  <text x="100" y="100" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="32" font-weight="bold" fill="#263238">议程</text>
+  <path fill="#1565C0" d="M101.50,115 H148.50 A1.50,1.50 0 0 1 150,116.50 V116.50 A1.50,1.50 0 0 1 148.50,118 H101.50 A1.50,1.50 0 0 1 100,116.50 V116.50 A1.50,1.50 0 0 1 101.50,115 Z" />
+
+  
+  
+  <g>
+    <circle cx="150" cy="210" r="28" fill="#1565C0" />
+    <text x="150" y="217" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="210" y="205" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="26" font-weight="bold" fill="#263238">项目背景</text>
+    <text x="210" y="235" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">了解 DocuMind AI 的定位与价值主张</text>
+  </g>
+
+  
+  <line x1="150" y1="250" x2="150" y2="280" stroke="#B0BEC5" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <g>
+    <circle cx="150" cy="320" r="28" fill="#1565C0" />
+    <text x="150" y="327" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="210" y="315" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="26" font-weight="bold" fill="#263238">核心痛点</text>
+    <text x="210" y="345" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">传统文档问答的三大关键挑战</text>
+  </g>
+
+  
+  <line x1="150" y1="360" x2="150" y2="390" stroke="#B0BEC5" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <g>
+    <circle cx="150" cy="430" r="28" fill="#1565C0" />
+    <text x="150" y="437" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="210" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="26" font-weight="bold" fill="#263238">核心逻辑流</text>
+    <text x="210" y="455" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">多Agent协作 + 长链推理的完整体系</text>
+  </g>
+
+  
+  <line x1="150" y1="470" x2="150" y2="500" stroke="#B0BEC5" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <g>
+    <circle cx="150" cy="540" r="28" fill="#1565C0" />
+    <text x="150" y="547" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">4</text>
+    <text x="210" y="535" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="26" font-weight="bold" fill="#263238">技术选型</text>
+    <text x="210" y="565" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">支撑系统的核心技术栈</text>
+  </g>
+
+  
+  <line x1="150" y1="580" x2="150" y2="610" stroke="#B0BEC5" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <g>
+    <circle cx="150" cy="650" r="28" fill="#1565C0" />
+    <text x="150" y="657" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">5</text>
+    <text x="210" y="645" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="26" font-weight="bold" fill="#263238">预期效果</text>
+    <text x="210" y="675" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">量化指标与性能目标</text>
+  </g>
+
+  
+  <circle cx="1100" cy="360" r="200" fill="#1565C0" fill-opacity="0.03" />
+  <circle cx="1100" cy="360" r="150" fill="#00ACC1" fill-opacity="0.04" />
+
+  
+  <rect x="0" y="700" width="1280" height="20" fill="#F0F6FF" />
+  <text x="1220" y="713" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="11" fill="#90A4AE">DocuMind AI · 2026.05</text>
+</svg>

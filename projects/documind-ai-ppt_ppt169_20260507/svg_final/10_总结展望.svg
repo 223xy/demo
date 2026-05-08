@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#00ACC1" />
+    </linearGradient>
+    <radialGradient id="bgOrb" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <circle cx="640" cy="300" r="400" fill="url(#bgOrb)" />
+
+  
+  <text x="640" y="70" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="32" font-weight="bold" fill="#263238">总结与展望</text>
+  <path fill="url(#heroGrad)" d="M591.50,88 H688.50 A1.50,1.50 0 0 1 690,89.50 V89.50 A1.50,1.50 0 0 1 688.50,91 H591.50 A1.50,1.50 0 0 1 590,89.50 V89.50 A1.50,1.50 0 0 1 591.50,88 Z" />
+
+  
+  <path fill="url(#heroGrad)" d="M225,120 H1055 A35,35 0 0 1 1090,155 V155 A35,35 0 0 1 1055,190 H225 A35,35 0 0 1 190,155 V155 A35,35 0 0 1 225,120 Z" />
+  <text x="640" y="162" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">DocuMind AI = RAG 基础 + 长链推理引擎 + 多Agent协作</text>
+
+  
+  <g>
+    <path fill="#FFFFFF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M130,235 H450 A10,10 0 0 1 460,245 V395 A10,10 0 0 1 450,405 H130 A10,10 0 0 1 120,395 V245 A10,10 0 0 1 130,235 Z" />
+    <path fill="#F0F6FF" d="M130,235 H450 A10,10 0 0 1 460,245 V275 A10,10 0 0 1 450,285 H130 A10,10 0 0 1 120,275 V245 A10,10 0 0 1 130,235 Z" />
+    <rect x="120" y="275" width="340" height="10" fill="#F0F6FF" />
+    
+  <g transform="translate(145.0, 252.0)" fill="#1565C0">
+    <path d="M14 3.072a8 8 0 0 1 2.32 11.834l5.387 5.387a1 1 0 0 1 -1.414 1.414l-5.388 -5.387a8 8 0 1 1 -.905 -13.249" />
+  </g>
+    <text x="180" y="270" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#263238">检索更精准</text>
+    <text x="145" y="330" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">多策略融合检索</text>
+    <text x="145" y="358" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">Top-5 Recall &gt; 92%</text>
+    <text x="145" y="386" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">语义 + 关键词 + 关系互补</text>
+  </g>
+
+  <g>
+    <path fill="#FFFFFF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M480,235 H800 A10,10 0 0 1 810,245 V395 A10,10 0 0 1 800,405 H480 A10,10 0 0 1 470,395 V245 A10,10 0 0 1 480,235 Z" />
+    <path fill="#F0F6FF" d="M480,235 H800 A10,10 0 0 1 810,245 V275 A10,10 0 0 1 800,285 H480 A10,10 0 0 1 470,275 V245 A10,10 0 0 1 480,235 Z" />
+    <rect x="470" y="275" width="340" height="10" fill="#F0F6FF" />
+    
+  <g transform="translate(495.0, 252.0)" fill="#1565C0">
+    <path d="M11.998 2l.118 .007l.059 .008l.061 .013l.111 .034a.993 .993 0 0 1 .217 .112l.104 .082l.255 .218a11 11 0 0 0 7.189 2.537l.342 -.01a1 1 0 0 1 1.005 .717a13 13 0 0 1 -9.208 16.25a1 1 0 0 1 -.502 0a13 13 0 0 1 -9.209 -16.25a1 1 0 0 1 1.005 -.717a11 11 0 0 0 7.531 -2.527l.263 -.225l.096 -.075a.993 .993 0 0 1 .217 -.112l.112 -.034a.97 .97 0 0 1 .119 -.021l.115 -.007zm3.71 7.293a1 1 0 0 0 -1.415 0l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.32 1.497l2 2l.094 .083a1 1 0 0 0 1.32 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="530" y="270" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#263238">答案更可信</text>
+    <text x="495" y="330" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">Verifier + Critic 双重保障</text>
+    <text x="495" y="358" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">事实性 &gt; 95%</text>
+    <text x="495" y="386" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">带引用来源，可追溯审计</text>
+  </g>
+
+  <g>
+    <path fill="#FFFFFF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M830,235 H1150 A10,10 0 0 1 1160,245 V395 A10,10 0 0 1 1150,405 H830 A10,10 0 0 1 820,395 V245 A10,10 0 0 1 830,235 Z" />
+    <path fill="#F0F6FF" d="M830,235 H1150 A10,10 0 0 1 1160,245 V275 A10,10 0 0 1 1150,285 H830 A10,10 0 0 1 820,275 V245 A10,10 0 0 1 830,235 Z" />
+    <rect x="820" y="275" width="340" height="10" fill="#F0F6FF" />
+    
+  <g transform="translate(845.0, 252.0)" fill="#1565C0">
+    <path d="M10 2a3 3 0 0 1 2.995 2.824l.005 .176v1h3a2 2 0 0 1 1.995 1.85l.005 .15v3h1a3 3 0 0 1 .176 5.995l-.176 .005h-1v3a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-1a1 1 0 0 0 -1.993 -.117l-.007 .117v1a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h1a1 1 0 0 0 .117 -1.993l-.117 -.007h-1a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h3v-1a3 3 0 0 1 3 -3z" />
+  </g>
+    <text x="880" y="270" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#263238">推理更深度</text>
+    <text x="845" y="330" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">6步长链推理</text>
+    <text x="845" y="358" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">多跳问题解决率 +40%</text>
+    <text x="845" y="386" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#607D8B">6 Agent协同分工</text>
+  </g>
+
+  
+  <rect x="120" y="440" width="1040" height="1" fill="#B0BEC5" fill-opacity="0.3" />
+
+  
+  <text x="640" y="490" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1565C0">未来方向</text>
+
+  <g>
+    <path fill="#F0F6FF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M128,520 H432 A8,8 0 0 1 440,528 V567 A8,8 0 0 1 432,575 H128 A8,8 0 0 1 120,567 V528 A8,8 0 0 1 128,520 Z" />
+    <text x="280" y="547" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#263238">支持更多文档类型（图片、音频）</text>
+
+    <path fill="#F0F6FF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M488,520 H792 A8,8 0 0 1 800,528 V567 A8,8 0 0 1 792,575 H488 A8,8 0 0 1 480,567 V528 A8,8 0 0 1 488,520 Z" />
+    <text x="640" y="547" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#263238">增强多模态理解能力</text>
+
+    <path fill="#F0F6FF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M848,520 H1152 A8,8 0 0 1 1160,528 V567 A8,8 0 0 1 1152,575 H848 A8,8 0 0 1 840,567 V528 A8,8 0 0 1 848,520 Z" />
+    <text x="1000" y="547" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" fill="#263238">开放 API 生态，赋能开发者</text>
+  </g>
+
+  
+  <text x="640" y="640" text-anchor="middle" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="44" font-weight="bold" fill="#1565C0">Thank You</text>
+  <text x="640" y="678" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" fill="#607D8B">DocuMind AI · 让文档理解更智能</text>
+
+  
+  <rect x="0" y="700" width="1280" height="20" fill="#F0F6FF" />
+  <text x="1220" y="713" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="11" fill="#90A4AE">DocuMind AI · 2026.05</text>
+</svg>

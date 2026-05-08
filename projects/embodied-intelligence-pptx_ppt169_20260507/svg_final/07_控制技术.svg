@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <path fill="#1565C0" d="M62,40 H62 A2,2 0 0 1 64,42 V70 A2,2 0 0 1 62,72 H62 A2,2 0 0 1 60,70 V42 A2,2 0 0 1 62,40 Z" />
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">控制：精细动作的终极执行</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Control — 从计划到毫秒级执行的最后一环</text>
+
+  
+  <path fill="#F5F7FA" d="M70,120 H335 A10,10 0 0 1 345,130 V210 A10,10 0 0 1 335,220 H70 A10,10 0 0 1 60,210 V130 A10,10 0 0 1 70,120 Z" />
+  <circle cx="110" cy="170" r="24" fill="#1565C0" />
+  <text x="110" y="177" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="18" fill="#FFFFFF">1</text>
+  <text x="155" y="162" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">意图理解</text>
+  <text x="155" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">解析目标与约束</text>
+
+  <text x="365" y="175" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#BDBDBD">→</text>
+
+  <path fill="#F5F7FA" d="M390,120 H655 A10,10 0 0 1 665,130 V210 A10,10 0 0 1 655,220 H390 A10,10 0 0 1 380,210 V130 A10,10 0 0 1 390,120 Z" />
+  <circle cx="430" cy="170" r="24" fill="#42A5F5" />
+  <text x="430" y="177" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="18" fill="#FFFFFF">2</text>
+  <text x="475" y="162" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">轨迹生成</text>
+  <text x="475" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">逆运动学求解</text>
+
+  <text x="685" y="175" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#BDBDBD">→</text>
+
+  <path fill="#F5F7FA" d="M710,120 H975 A10,10 0 0 1 985,130 V210 A10,10 0 0 1 975,220 H710 A10,10 0 0 1 700,210 V130 A10,10 0 0 1 710,120 Z" />
+  <circle cx="750" cy="170" r="24" fill="#1565C0" />
+  <text x="750" y="177" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="18" fill="#FFFFFF">3</text>
+  <text x="795" y="162" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">实时执行</text>
+  <text x="795" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">1000Hz 力矩闭环</text>
+
+  <text x="1005" y="175" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#BDBDBD">→</text>
+
+  <path fill="#F5F7FA" d="M1030,120 H1210 A10,10 0 0 1 1220,130 V210 A10,10 0 0 1 1210,220 H1030 A10,10 0 0 1 1020,210 V130 A10,10 0 0 1 1030,120 Z" />
+  <circle cx="1070" cy="170" r="24" fill="#0D47A1" />
+  <text x="1070" y="177" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="18" fill="#FFFFFF">4</text>
+  <text x="1115" y="162" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">学习优化</text>
+  <text x="1115" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">RL/IL 持续精进</text>
+
+  
+  <path fill="#F5F7FA" d="M70,260 H630 A10,10 0 0 1 640,270 V440 A10,10 0 0 1 630,450 H70 A10,10 0 0 1 60,440 V270 A10,10 0 0 1 70,260 Z" />
+  <path fill="#1565C0" d="M63,260 H63 A3,3 0 0 1 66,263 V447 A3,3 0 0 1 63,450 H63 A3,3 0 0 1 60,447 V263 A3,3 0 0 1 63,260 Z" />
+  <text x="90" y="300" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="22" fill="#212121">阻抗控制</text>
+  <text x="90" y="325" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">Impedance Control</text>
+  <text x="90" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">力与位置的动态平衡 — 像人的手臂一样柔顺</text>
+  <text x="90" y="390" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">设定刚度/阻尼参数，让机器人在接触环境时表现出自然的柔顺性</text>
+  <text x="90" y="420" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">适用于装配、打磨等力敏感任务</text>
+
+  <path fill="#F5F7FA" d="M650,260 H1210 A10,10 0 0 1 1220,270 V440 A10,10 0 0 1 1210,450 H650 A10,10 0 0 1 640,440 V270 A10,10 0 0 1 650,260 Z" />
+  <path fill="#42A5F5" d="M643,260 H643 A3,3 0 0 1 646,263 V447 A3,3 0 0 1 643,450 H643 A3,3 0 0 1 640,447 V263 A3,3 0 0 1 643,260 Z" />
+  <text x="670" y="300" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="22" fill="#212121">导纳控制</text>
+  <text x="670" y="325" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">Admittance Control</text>
+  <text x="670" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">外力响应与柔顺交互 — 感知外力并做出顺应</text>
+  <text x="670" y="390" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">测量外力 → 计算期望运动 → 位置控制跟踪</text>
+  <text x="670" y="420" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">适用于人机协作、示教编程等场景</text>
+
+  <path fill="#F5F7FA" d="M70,470 H630 A10,10 0 0 1 640,480 V640 A10,10 0 0 1 630,650 H70 A10,10 0 0 1 60,640 V480 A10,10 0 0 1 70,470 Z" />
+  <path fill="#1565C0" d="M63,470 H63 A3,3 0 0 1 66,473 V647 A3,3 0 0 1 63,650 H63 A3,3 0 0 1 60,647 V473 A3,3 0 0 1 63,470 Z" />
+  <text x="90" y="510" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="22" fill="#212121">模型预测控制 (MPC)</text>
+  <text x="90" y="535" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">Model Predictive Control</text>
+  <text x="90" y="570" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">滚动时域优化 — 每步求解有限时域最优控制问题</text>
+  <text x="90" y="600" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">适用于双足行走、动态操作等高维系统</text>
+
+  <path fill="#F5F7FA" d="M650,470 H1210 A10,10 0 0 1 1220,480 V640 A10,10 0 0 1 1210,650 H650 A10,10 0 0 1 640,640 V480 A10,10 0 0 1 650,470 Z" />
+  <path fill="#0D47A1" d="M643,470 H643 A3,3 0 0 1 646,473 V647 A3,3 0 0 1 643,650 H643 A3,3 0 0 1 640,647 V473 A3,3 0 0 1 643,470 Z" />
+  <text x="670" y="510" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="22" fill="#212121">Sim-to-Real 迁移</text>
+  <text x="670" y="535" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">Simulation to Reality</text>
+  <text x="670" y="570" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">在仿真中训练控制策略，迁移到真实机器人</text>
+  <text x="670" y="600" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">域随机化 + 动态随机化缩短 sim-to-real gap</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">07 / 13</text>
+</svg>

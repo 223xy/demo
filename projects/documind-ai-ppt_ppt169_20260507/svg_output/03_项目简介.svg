@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#00ACC1"/>
+    </linearGradient>
+    <radialGradient id="softBg" cx="90%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#42A5F5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <circle cx="1152" cy="72" r="400" fill="url(#softBg)"/>
+
+  <!-- Header area -->
+  <text x="100" y="90" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="32" font-weight="bold" fill="#263238">项目简介</text>
+  <rect x="100" y="105" width="50" height="3" rx="1.5" fill="#1565C0"/>
+
+  <!-- Left content zone - spacious text blocks -->
+  <g>
+    <!-- What is DocuMind AI -->
+    <text x="100" y="180" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1565C0">什么是 DocuMind AI？</text>
+
+    <text x="100" y="230" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" fill="#263238">
+      DocuMind AI 是一个基于<tspan fill="#1565C0" font-weight="bold">检索增强生成（RAG）</tspan>的
+    </text>
+    <text x="100" y="260" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" fill="#263238">
+      新一代智能文档理解平台，通过<tspan fill="#1565C0" font-weight="bold">多Agent协作</tspan>与
+    </text>
+    <text x="100" y="290" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" fill="#263238">
+      <tspan fill="#1565C0" font-weight="bold">长链推理</tspan>机制实现"检索到生成"的完整智能链路。
+    </text>
+
+    <!-- Divider -->
+    <rect x="100" y="330" width="500" height="1" fill="#B0BEC5" fill-opacity="0.4"/>
+
+    <!-- Key value props -->
+    <text x="100" y="385" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1565C0">核心能力</text>
+
+    <use data-icon="tabler-filled/search" x="100" y="415" width="32" height="32" fill="#1565C0"/>
+    <text x="145" y="438" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" fill="#263238">多策略文档检索 — 向量 + 关键词 + 知识图谱</text>
+
+    <use data-icon="tabler-filled/puzzle" x="100" y="465" width="32" height="32" fill="#00ACC1"/>
+    <text x="145" y="488" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" fill="#263238">6步长链推理 — 从查询解析到综合生成</text>
+
+    <use data-icon="tabler-filled/shield-check" x="100" y="515" width="32" height="32" fill="#00ACC1"/>
+    <text x="145" y="538" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" fill="#263238">事实校验 + 自我批判 — 答案可信度 > 95%</text>
+
+    <!-- Divider -->
+    <rect x="100" y="575" width="500" height="1" fill="#B0BEC5" fill-opacity="0.4"/>
+
+    <use data-icon="tabler-filled/book" x="100" y="605" width="32" height="32" fill="#1565C0"/>
+    <text x="145" y="628" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="20" fill="#263238">
+      支持<tspan font-weight="bold" fill="#1565C0">PDF、Word、Wiki</tspan>等多种文档格式
+    </text>
+  </g>
+
+  <!-- Right zone - concept diagram -->
+  <g>
+    <circle cx="870" cy="340" r="140" fill="#F0F6FF" stroke="#1565C0" stroke-width="2" stroke-opacity="0.15"/>
+    <circle cx="870" cy="340" r="100" fill="none" stroke="#00ACC1" stroke-width="1.5" stroke-opacity="0.2"/>
+    <circle cx="870" cy="340" r="60" fill="url(#heroGrad)"/>
+
+    <text x="870" y="335" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">RAG</text>
+    <text x="870" y="355" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#FFFFFF" fill-opacity="0.8">引擎</text>
+
+    <!-- Floating labels around center -->
+    <text x="690" y="280" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">检索</text>
+    <text x="690" y="305" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">向量+关键词</text>
+
+    <text x="1050" y="280" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">分析</text>
+    <text x="1050" y="305" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">长链推理</text>
+
+    <text x="690" y="420" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">验证</text>
+    <text x="690" y="445" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">事实校验</text>
+
+    <text x="1050" y="420" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">生成</text>
+    <text x="1050" y="445" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">带引用答案</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="0" y="700" width="1280" height="20" fill="#F0F6FF"/>
+  <text x="1220" y="713" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="11" fill="#90A4AE">DocuMind AI · 项目简介</text>
+</svg>

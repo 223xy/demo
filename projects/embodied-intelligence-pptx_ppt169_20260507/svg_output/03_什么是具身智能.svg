@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header bar -->
+  <rect x="60" y="40" width="4" height="32" rx="2" fill="#1565C0"/>
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">什么是具身智能</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Embodied Intelligence — Definition &amp; Core Thesis</text>
+
+  <!-- Main statement - breathing layout: single centered block -->
+  <rect x="100" y="140" width="1080" height="220" rx="0" fill="#F5F7FA"/>
+  <rect x="100" y="140" width="1080" height="6" rx="0" fill="#1565C0"/>
+
+  <text x="640" y="200" text-anchor="middle" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="28" fill="#212121">智能，必须在身体中存在</text>
+
+  <text x="640" y="245" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="20" fill="#212121">具身智能假设：真正的智能无法脱离物理身体而存在。</text>
+  <text x="640" y="275" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="20" fill="#212121">智能体通过感知环境、规划行为、执行动作的闭环，</text>
+  <text x="640" y="305" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="20" fill="#212121">在与世界的持续交互中学习和进化。</text>
+  <text x="640" y="340" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#757575">"The mind is not in the brain — it is in the whole body-in-the-world."</text>
+
+  <!-- Perception-Action loop -->
+  <text x="640" y="420" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="24" fill="#1565C0">感知  ⇄  认知  ⇄  行动</text>
+
+  <!-- Three key differentiators - NOT cards, using simple text rows -->
+  <line x1="160" y1="465" x2="1120" y2="465" stroke="#E0E0E0" stroke-width="1"/>
+
+  <circle cx="240" cy="520" r="4" fill="#1565C0"/>
+  <text x="260" y="526" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">不是符号推理</text>
+  <text x="440" y="526" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#757575">— 传统AI依赖抽象符号，具身智能扎根物理交互</text>
+
+  <circle cx="240" cy="570" r="4" fill="#1565C0"/>
+  <text x="260" y="576" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">不是缸中之脑</text>
+  <text x="440" y="576" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#757575">— 身体提供理解物理规律、因果结构和社交意图的第一人称视角</text>
+
+  <circle cx="240" cy="620" r="4" fill="#1565C0"/>
+  <text x="260" y="626" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">不是被动接收</text>
+  <text x="440" y="626" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#757575">— 感知是主动探索世界的过程，而非被动采集数据</text>
+
+  <!-- Footer -->
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">03 / 13</text>
+</svg>

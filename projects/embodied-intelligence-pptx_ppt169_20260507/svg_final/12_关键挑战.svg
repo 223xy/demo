@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <path fill="#1565C0" d="M62,40 H62 A2,2 0 0 1 64,42 V70 A2,2 0 0 1 62,72 H62 A2,2 0 0 1 60,70 V42 A2,2 0 0 1 62,40 Z" />
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">前进路上的关键挑战</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Challenges — 通往通用具身智能仍需跨越的障碍</text>
+
+  
+  <path fill="#F5F7FA" d="M72,130 H608 A12,12 0 0 1 620,142 V358 A12,12 0 0 1 608,370 H72 A12,12 0 0 1 60,358 V142 A12,12 0 0 1 72,130 Z" />
+  <path fill="#1565C0" d="M63,130 H617 A3,3 0 0 1 620,133 V133 A3,3 0 0 1 617,136 H63 A3,3 0 0 1 60,133 V133 A3,3 0 0 1 63,130 Z" />
+
+  
+  <g transform="translate(90.0, 175.0) scale(2.5)" fill="#1565C0">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16L4.35009 13.3929C2.24773 11.8912 1 9.46667 1 6.88306V3L8 0L15 3V6.88306C15 9.46667 13.7523 11.8912 11.6499 13.3929L8 16ZM12.2071 5.70711L10.7929 4.29289L7 8.08579L5.20711 6.29289L3.79289 7.70711L7 10.9142L12.2071 5.70711Z" />
+  </g>
+
+  <text x="150" y="195" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="24" fill="#212121">安全性</text>
+  <text x="150" y="218" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#757575">Safety</text>
+
+  <text x="90" y="265" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">物理世界中的人机安全交互是首要挑战</text>
+  <text x="90" y="295" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">力控 + 碰撞检测 + 安全停止机制</text>
+  <text x="90" y="325" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">形式化验证 + 红队测试框架尚未成熟</text>
+
+  <path fill="#F5F7FA" d="M672,130 H1208 A12,12 0 0 1 1220,142 V358 A12,12 0 0 1 1208,370 H672 A12,12 0 0 1 660,358 V142 A12,12 0 0 1 672,130 Z" />
+  <path fill="#42A5F5" d="M663,130 H1217 A3,3 0 0 1 1220,133 V133 A3,3 0 0 1 1217,136 H663 A3,3 0 0 1 660,133 V133 A3,3 0 0 1 663,130 Z" />
+
+  
+  <g transform="translate(690.0, 175.0) scale(2.5)" fill="#42A5F5">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M6.50001 0H9.50001L10.0939 2.37548C10.7276 2.6115 11.3107 2.95155 11.8223 3.37488L14.1782 2.70096L15.6782 5.29904L13.9173 7.00166C13.9717 7.32634 14 7.65987 14 8C14 8.34013 13.9717 8.67366 13.9173 8.99834L15.6782 10.701L14.1782 13.299L11.8223 12.6251C11.3107 13.0484 10.7276 13.3885 10.0939 13.6245L9.50001 16H6.50001L5.90614 13.6245C5.27242 13.3885 4.68934 13.0484 4.17768 12.6251L1.82181 13.299L0.321808 10.701L2.08269 8.99834C2.02831 8.67366 2.00001 8.34013 2.00001 8C2.00001 7.65987 2.02831 7.32634 2.08269 7.00166L0.321808 5.29904L1.82181 2.70096L4.17768 3.37488C4.68934 2.95155 5.27241 2.6115 5.90614 2.37548L6.50001 0ZM8.00001 10C9.10458 10 10 9.10457 10 8C10 6.89543 9.10458 6 8.00001 6C6.89544 6 6.00001 6.89543 6.00001 8C6.00001 9.10457 6.89544 10 8.00001 10Z" />
+  </g>
+
+  <text x="750" y="195" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="24" fill="#212121">数据稀缺</text>
+  <text x="750" y="218" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#757575">Data Scarcity</text>
+
+  <text x="690" y="265" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">机器人数据远少于文本/图像数据</text>
+  <text x="690" y="295" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">Sim-to-Real 域差距仍是瓶颈</text>
+  <text x="690" y="325" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">数据采集成本高 · 标注困难</text>
+
+  <path fill="#F5F7FA" d="M72,400 H608 A12,12 0 0 1 620,412 V628 A12,12 0 0 1 608,640 H72 A12,12 0 0 1 60,628 V412 A12,12 0 0 1 72,400 Z" />
+  <path fill="#1565C0" d="M63,400 H617 A3,3 0 0 1 620,403 V403 A3,3 0 0 1 617,406 H63 A3,3 0 0 1 60,403 V403 A3,3 0 0 1 63,400 Z" />
+
+  
+  <g transform="translate(90.0, 445.0) scale(2.5)" fill="#1565C0">
+    <path d="M8.16923 2.00234C8.11301 2.00078 8.0566 2 8 2C4.68629 2 2 4.68629 2 8C2 11.3137 4.68629 14 8 14C11.3137 14 14 11.3137 14 8C14 7.9434 13.9992 7.88699 13.9977 7.83077L15.7642 6.06422C15.9182 6.68407 16 7.33249 16 8C16 12.4183 12.4183 16 8 16C3.58172 16 0 12.4183 0 8C0 3.58172 3.58172 0 8 0C8.66751 0 9.31593 0.0817526 9.93578 0.235791L8.16923 2.00234Z" />
+    <path d="M4 7.99996C4 6.13612 5.27477 4.57002 7 4.12598V6.26752C6.4022 6.61333 6 7.25968 6 7.99996C6 9.10453 6.89543 9.99996 8 9.99996C8.74028 9.99996 9.38663 9.59776 9.73244 8.99996H11.874C11.4299 10.7252 9.86384 12 8 12C5.79086 12 4 10.2091 4 7.99996Z" />
+    <path d="M14 2L13 0L10 3V4.58579L7.79289 6.79289L9.20711 8.20711L11.4142 6H13L16 3L14 2Z" />
+  </g>
+
+  <text x="150" y="465" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="24" fill="#212121">泛化能力</text>
+  <text x="150" y="488" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#757575">Generalization</text>
+
+  <text x="90" y="535" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">从单一任务到开放世界的泛化</text>
+  <text x="90" y="565" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">未见物体、新环境的适应性不足</text>
+  <text x="90" y="595" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">长尾场景 (Corner Cases) 处理能力有限</text>
+
+  <path fill="#F5F7FA" d="M672,400 H1208 A12,12 0 0 1 1220,412 V628 A12,12 0 0 1 1208,640 H672 A12,12 0 0 1 660,628 V412 A12,12 0 0 1 672,400 Z" />
+  <path fill="#0D47A1" d="M663,400 H1217 A3,3 0 0 1 1220,403 V403 A3,3 0 0 1 1217,406 H663 A3,3 0 0 1 660,403 V403 A3,3 0 0 1 663,400 Z" />
+
+  
+  <g transform="translate(690.0, 445.0) scale(2.5)" fill="#0D47A1">
+    <path d="M6 10V6H10V10H6Z" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M3 2V0H5V2H7V0H9V2H11V0H13V2H14V3H16V5H14V7H16V9H14V11H16V13H14V14H13V16H11V14H9V16H7V14H5V16H3V14H2V13H0V11H2V9H0V7H2L2 5H0V3H2L2 2H3ZM4 4V12H12V4H4Z" />
+  </g>
+
+  <text x="750" y="465" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="24" fill="#212121">硬件与成本</text>
+  <text x="750" y="488" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#757575">Hardware &amp; Cost</text>
+
+  <text x="690" y="535" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">灵巧手、高扭矩电机等核心部件成本高</text>
+  <text x="690" y="565" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">供应链成熟度不足</text>
+  <text x="690" y="595" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">耐用性与可维护性待验证</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">12 / 13</text>
+</svg>

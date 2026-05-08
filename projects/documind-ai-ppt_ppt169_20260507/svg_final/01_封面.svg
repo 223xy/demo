@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#00ACC1" />
+    </linearGradient>
+    <radialGradient id="bgOrb" cx="80%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bgOrb2" cx="20%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#00ACC1" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <circle cx="1024" cy="140" r="360" fill="url(#bgOrb)" />
+  <circle cx="256" cy="576" r="280" fill="url(#bgOrb2)" />
+
+  
+  <rect x="0" y="0" width="1280" height="6" fill="url(#heroGrad)" />
+
+  
+  <path fill="url(#heroGrad)" d="M102,140 H102 A2,2 0 0 1 104,142 V538 A2,2 0 0 1 102,540 H102 A2,2 0 0 1 100,538 V142 A2,2 0 0 1 102,140 Z" />
+
+  
+  
+  <g transform="translate(100.0, 220.0) scale(2.1666666666666665)" fill="#1565C0">
+    <path d="M10 2a3 3 0 0 1 2.995 2.824l.005 .176v1h3a2 2 0 0 1 1.995 1.85l.005 .15v3h1a3 3 0 0 1 .176 5.995l-.176 .005h-1v3a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-1a1 1 0 0 0 -1.993 -.117l-.007 .117v1a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h1a1 1 0 0 0 .117 -1.993l-.117 -.007h-1a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h3v-1a3 3 0 0 1 3 -3z" />
+  </g>
+
+  
+  <text x="100" y="340" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="60" font-weight="bold" fill="#1565C0" letter-spacing="-1">DocuMind AI</text>
+
+  
+  <text x="100" y="410" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="26" font-weight="normal" fill="#607D8B">基于多Agent协作与长链推理的智能文档理解平台</text>
+
+  
+  <path fill="#00ACC1" d="M101.50,445 H178.50 A1.50,1.50 0 0 1 180,446.50 V446.50 A1.50,1.50 0 0 1 178.50,448 H101.50 A1.50,1.50 0 0 1 100,446.50 V446.50 A1.50,1.50 0 0 1 101.50,445 Z" />
+
+  
+  <text x="100" y="490" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" fill="#90A4AE">RAG 检索增强 + 6步长链推理引擎 + 6 Agent协作体系</text>
+
+  
+  <circle cx="900" cy="300" r="160" fill="none" stroke="#1565C0" stroke-width="1" stroke-opacity="0.1" />
+  <circle cx="900" cy="300" r="120" fill="none" stroke="#00ACC1" stroke-width="1" stroke-opacity="0.15" />
+  <circle cx="900" cy="300" r="80" fill="none" stroke="#42A5F5" stroke-width="1" stroke-opacity="0.2" />
+
+  
+  <path fill="#F0F6FF" d="M778,480 H902 A18,18 0 0 1 920,498 V498 A18,18 0 0 1 902,516 H778 A18,18 0 0 1 760,498 V498 A18,18 0 0 1 778,480 Z" />
+  <text x="840" y="503" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">长链推理</text>
+
+  <path fill="#F0F6FF" d="M953,480 H1077 A18,18 0 0 1 1095,498 V498 A18,18 0 0 1 1077,516 H953 A18,18 0 0 1 935,498 V498 A18,18 0 0 1 953,480 Z" />
+  <text x="1015" y="503" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">多Agent协作</text>
+
+  <path fill="#F0F6FF" d="M866,530 H990 A18,18 0 0 1 1008,548 V548 A18,18 0 0 1 990,566 H866 A18,18 0 0 1 848,548 V548 A18,18 0 0 1 866,530 Z" />
+  <text x="928" y="553" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">可信验证</text>
+
+  
+  <rect x="0" y="680" width="1280" height="40" fill="#263238" />
+  <text x="60" y="705" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#90A4AE">DocuMind AI · 智能文档理解平台</text>
+  <text x="1220" y="705" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#90A4AE">2026.05</text>
+</svg>

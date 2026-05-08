@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="closingBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D47A1" />
+      <stop offset="100%" stop-color="#1565C0" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#closingBg)" />
+
+  
+  <circle cx="200" cy="200" r="200" fill="#FFFFFF" fill-opacity="0.03" />
+  <circle cx="1100" cy="550" r="250" fill="#42A5F5" fill-opacity="0.06" />
+
+  
+  <text x="640" y="200" text-anchor="middle" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="44" fill="#FFFFFF">身体，是智能的终极载体</text>
+
+  <line x1="400" y1="245" x2="880" y2="245" stroke="#42A5F5" stroke-width="2" stroke-opacity="0.4" />
+
+  <text x="640" y="300" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="22" fill="#FFFFFF" fill-opacity="0.8">当AI不再只是屏幕中的文字</text>
+  <text x="640" y="340" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="22" fill="#FFFFFF" fill-opacity="0.8">而是能感知、能行动、能与世界交互的存在</text>
+  <text x="640" y="380" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="22" fill="#FFFFFF" fill-opacity="0.8">智能的边界将被重新定义</text>
+
+  
+  <path fill="#FFFFFF" fill-opacity="0.08" d="M270,440 H1010 A30,30 0 0 1 1040,470 V470 A30,30 0 0 1 1010,500 H270 A30,30 0 0 1 240,470 V470 A30,30 0 0 1 270,440 Z" />
+  <text x="640" y="478" text-anchor="middle" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="22" fill="#42A5F5">感知 · 规划 · 控制 — 三位一体</text>
+
+  
+  <text x="640" y="560" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#FFFFFF" fill-opacity="0.5">Embodied Intelligence · 2026</text>
+
+  <text x="640" y="620" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#FFFFFF" fill-opacity="0.35">Thank You · 谢谢</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#FFFFFF" fill-opacity="0.3">13 / 13</text>
+</svg>

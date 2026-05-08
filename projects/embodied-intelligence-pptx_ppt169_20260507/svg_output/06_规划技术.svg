@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <rect x="60" y="40" width="4" height="32" rx="2" fill="#1565C0"/>
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">规划：从感知到行动的桥梁</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Planning — LLM/VLM 驱动的任务规划重塑机器人大脑</text>
+
+  <!-- Left text area -->
+  <rect x="60" y="120" width="680" height="500" rx="0" fill="#F5F7FA"/>
+  <rect x="60" y="120" width="680" height="6" rx="0" fill="#1565C0"/>
+
+  <text x="90" y="160" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="22" fill="#212121">任务规划的核心转变</text>
+
+  <text x="90" y="200" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="20" fill="#212121">传统方法：手工编写状态机</text>
+  <text x="90" y="230" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">每个任务需要工程师预先定义所有状态和转换逻辑</text>
+  <text x="90" y="260" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">无法应对未知环境变化，泛化能力极弱</text>
+
+  <line x1="90" y1="285" x2="710" y2="285" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="90" y="320" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="20" fill="#1565C0" font-weight="bold">新一代：LLM 驱动规划</text>
+  <text x="90" y="350" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">自然语言指令 → 自动分解为子任务序列</text>
+  <text x="90" y="380" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">动态应对环境变化，实时重规划能力</text>
+  <text x="90" y="410" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">TAMP（任务与运动规划）结合符号推理与连续优化</text>
+
+  <line x1="90" y1="440" x2="710" y2="440" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="90" y="480" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">"整理房间" → 拾取 → 分类 → 归位 → 擦拭 → 确认</text>
+
+  <!-- Key capabilities tags -->
+  <rect x="90" y="510" width="150" height="36" rx="18" fill="#1565C0" fill-opacity="0.08"/>
+  <text x="165" y="533" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#1565C0">任务分解</text>
+
+  <rect x="260" y="510" width="150" height="36" rx="18" fill="#1565C0" fill-opacity="0.08"/>
+  <text x="335" y="533" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#1565C0">路径规划</text>
+
+  <rect x="430" y="510" width="150" height="36" rx="18" fill="#1565C0" fill-opacity="0.08"/>
+  <text x="505" y="533" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#1565C0">重规划</text>
+
+  <rect x="600" y="510" width="110" height="36" rx="18" fill="#1565C0" fill-opacity="0.08"/>
+  <text x="655" y="533" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#1565C0">容错</text>
+
+  <!-- Right: Planning flow -->
+  <rect x="780" y="120" width="440" height="500" rx="12" fill="#F5F7FA"/>
+
+  <text x="1000" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="20" fill="#212121">规划流程</text>
+
+  <!-- Step circles and text -->
+  <circle cx="1000" cy="210" r="28" fill="#1565C0"/>
+  <text x="1000" y="217" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="22" fill="#FFFFFF">1</text>
+  <text x="1000" y="260" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">自然语言指令</text>
+  <text x="1000" y="282" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">"把蓝色杯子放在桌上"</text>
+
+  <line x1="1000" y1="300" x2="1000" y2="335" stroke="#E0E0E0" stroke-width="2"/>
+
+  <circle cx="1000" cy="365" r="28" fill="#42A5F5"/>
+  <text x="1000" y="372" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="22" fill="#FFFFFF">2</text>
+  <text x="1000" y="415" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">LLM 任务分解</text>
+  <text x="1000" y="437" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">定位 → 规划路径 → 抓取 → 移动 → 放置</text>
+
+  <line x1="1000" y1="455" x2="1000" y2="490" stroke="#E0E0E0" stroke-width="2"/>
+
+  <circle cx="1000" cy="520" r="28" fill="#0D47A1"/>
+  <text x="1000" y="527" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="22" fill="#FFFFFF">3</text>
+  <text x="1000" y="570" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">运动轨迹生成</text>
+  <text x="1000" y="592" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">逆运动学求解 + 碰撞检测</text>
+
+  <!-- Footer -->
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">06 / 13</text>
+</svg>

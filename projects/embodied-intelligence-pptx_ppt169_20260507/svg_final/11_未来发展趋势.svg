@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <path fill="#1565C0" d="M62,40 H62 A2,2 0 0 1 64,42 V70 A2,2 0 0 1 62,72 H62 A2,2 0 0 1 60,70 V42 A2,2 0 0 1 62,40 Z" />
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">具身智能的下一个十年</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Future Trends — 技术栈正在经历范式级变革</text>
+
+  
+  
+  <text x="100" y="155" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="48" fill="#1565C0" fill-opacity="0.2">01</text>
+  <text x="180" y="145" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="26" fill="#212121">大模型 + 具身智能深度融合</text>
+  <text x="180" y="172" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#757575">VLA（视觉-语言-动作）模型成为标配，实现端到端从感知到控制。RT-2、Octo 等通用机器人基础模型正在涌现</text>
+
+  <line x1="100" y1="200" x2="1180" y2="200" stroke="#E0E0E0" stroke-width="1" />
+
+  
+  <text x="100" y="255" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="48" fill="#42A5F5" fill-opacity="0.2">02</text>
+  <text x="180" y="245" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="26" fill="#212121">通用操作能力突破</text>
+  <text x="180" y="272" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#757575">从单一任务到多任务泛化，灵巧手实现类人精细操作。模仿学习 + 强化学习加速技能获取，数据飞轮效应初显</text>
+
+  <line x1="100" y1="300" x2="1180" y2="300" stroke="#E0E0E0" stroke-width="1" />
+
+  
+  <text x="100" y="355" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="48" fill="#1565C0" fill-opacity="0.2">03</text>
+  <text x="180" y="345" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="26" fill="#212121">硬件成本指数级下降</text>
+  <text x="180" y="372" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#757575">人形机器人从百万级降至十万级，供应链成熟推动规模化。国产核心零部件（电机/减速器/传感器）快速追赶，降本路径清晰</text>
+
+  <line x1="100" y1="400" x2="1180" y2="400" stroke="#E0E0E0" stroke-width="1" />
+
+  
+  <text x="100" y="455" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="48" fill="#0D47A1" fill-opacity="0.2">04</text>
+  <text x="180" y="445" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="26" fill="#212121">人机协作走向深度融合</text>
+  <text x="180" y="472" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#757575">从安全隔离到物理协作，机器人成为人类的"第二双手"。具身智能 + AR/VR 远程操控，打造人机共融的新生产力范式</text>
+
+  
+  <path fill="#F5F7FA" d="M112,530 H1168 A12,12 0 0 1 1180,542 V618 A12,12 0 0 1 1168,630 H112 A12,12 0 0 1 100,618 V542 A12,12 0 0 1 112,530 Z" />
+  <path fill="#1565C0" d="M103,530 H1177 A3,2.50 0 0 1 1180,532.50 V532.50 A3,2.50 0 0 1 1177,535 H103 A3,2.50 0 0 1 100,532.50 V532.50 A3,2.50 0 0 1 103,530 Z" />
+
+  <text x="640" y="570" text-anchor="middle" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="22" fill="#212121">2026 → 2030：从专用系统 → 通用平台 → 从工厂 → 走进生活</text>
+  <text x="640" y="600" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#757575">具身智能正处于 ChatGPT 时刻的前夜 — 技术栈、供应链、应用场景三线并进</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">11 / 13</text>
+</svg>

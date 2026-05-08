@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#00ACC1" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <text x="100" y="50" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="32" font-weight="bold" fill="#263238">技术选型</text>
+  <text x="100" y="78" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="15" fill="#607D8B">AI模型层 · 数据存储层 · 工程部署层</text>
+  <path fill="#1565C0" d="M101.50,92 H148.50 A1.50,1.50 0 0 1 150,93.50 V93.50 A1.50,1.50 0 0 1 148.50,95 H101.50 A1.50,1.50 0 0 1 100,93.50 V93.50 A1.50,1.50 0 0 1 101.50,92 Z" />
+
+  
+  <g>
+    <path fill="#FFFFFF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M70,130 H425 A10,10 0 0 1 435,140 V665 A10,10 0 0 1 425,675 H70 A10,10 0 0 1 60,665 V140 A10,10 0 0 1 70,130 Z" />
+    
+    <path fill="url(#heroGrad)" d="M70,130 H425 A10,10 0 0 1 435,140 V180 A10,10 0 0 1 425,190 H70 A10,10 0 0 1 60,180 V140 A10,10 0 0 1 70,130 Z" />
+    <rect x="60" y="180" width="375" height="10" fill="url(#heroGrad)" />
+    
+  <g transform="translate(85.0, 152.0)" fill="#FFFFFF">
+    <path d="M10 2a3 3 0 0 1 2.995 2.824l.005 .176v1h3a2 2 0 0 1 1.995 1.85l.005 .15v3h1a3 3 0 0 1 .176 5.995l-.176 .005h-1v3a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-1a1 1 0 0 0 -1.993 -.117l-.007 .117v1a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h1a1 1 0 0 0 .117 -1.993l-.117 -.007h-1a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h3v-1a3 3 0 0 1 3 -3z" />
+  </g>
+    <text x="120" y="170" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">AI &amp; 模型层</text>
+
+    
+    <g>
+      <path fill="#F0F6FF" d="M93,215 H402 A8,8 0 0 1 410,223 V287 A8,8 0 0 1 402,295 H93 A8,8 0 0 1 85,287 V223 A8,8 0 0 1 93,215 Z" />
+      <text x="105" y="245" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Claude 4.5</text>
+      <text x="105" y="272" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">大语言模型 · 长上下文 + 结构化推理</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M93,310 H402 A8,8 0 0 1 410,318 V382 A8,8 0 0 1 402,390 H93 A8,8 0 0 1 85,382 V318 A8,8 0 0 1 93,310 Z" />
+      <text x="105" y="340" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">text-embedding-3-large</text>
+      <text x="105" y="367" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">嵌入模型 · 高精度语义向量生成</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M93,405 H402 A8,8 0 0 1 410,413 V477 A8,8 0 0 1 402,485 H93 A8,8 0 0 1 85,477 V413 A8,8 0 0 1 93,405 Z" />
+      <text x="105" y="435" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Multi-Agent Orchestrator</text>
+      <text x="105" y="462" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">6 Agent协作 · 黑板架构 + 迭代改进</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M93,500 H402 A8,8 0 0 1 410,508 V572 A8,8 0 0 1 402,580 H93 A8,8 0 0 1 85,572 V508 A8,8 0 0 1 93,500 Z" />
+      <text x="105" y="530" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Long-Chain RAG Engine</text>
+      <text x="105" y="557" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">6步推理链 · 检索→验证→生成</text>
+    </g>
+  </g>
+
+  
+  <g>
+    <path fill="#FFFFFF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M462,130 H817 A10,10 0 0 1 827,140 V665 A10,10 0 0 1 817,675 H462 A10,10 0 0 1 452,665 V140 A10,10 0 0 1 462,130 Z" />
+    <path fill="url(#heroGrad)" d="M462,130 H817 A10,10 0 0 1 827,140 V180 A10,10 0 0 1 817,190 H462 A10,10 0 0 1 452,180 V140 A10,10 0 0 1 462,130 Z" />
+    <rect x="452" y="180" width="375" height="10" fill="url(#heroGrad)" />
+    
+  <g transform="translate(477.0, 152.0)" fill="#FFFFFF">
+    <path d="M3 15.731c1.968 1.507 5.234 2.269 9 2.269c3.76 0 7.025 -.76 9 -2.252v2.252c0 2.425 -3.895 3.936 -8.693 3.998l-.307 .002c-4.938 0 -9 -1.523 -9 -4z" />
+    <path d="M3 9.731c1.968 1.507 5.234 2.269 9 2.269c3.76 0 7.025 -.76 9 -2.252v2.252c0 2.477 -4.062 4 -9 4c-4.798 0 -8.77 -1.438 -8.979 -3.795l-.016 -.101l-.005 -.104z" />
+    <path d="M12 2c1.041 0 2.044 .068 2.977 .198l.469 .071q .84 .14 1.586 .348l.44 .131l.075 .024a11 11 0 0 1 .805 .3l.199 .086q .535 .242 .967 .53q .165 .11 .313 .225a3.8 3.8 0 0 1 .669 .668l.091 .128q .07 .105 .129 .211l.07 .139q .163 .35 .2 .73l.01 .211c0 2.477 -4.062 4 -9 4c-4.798 0 -8.77 -1.438 -8.979 -3.795a1 1 0 0 1 -.021 -.205l.005 -.104l.016 -.1c.205 -2.306 4.01 -3.733 8.667 -3.794z" />
+  </g>
+    <text x="512" y="170" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">数据 &amp; 存储</text>
+
+    <g>
+      <path fill="#F0F6FF" d="M485,215 H794 A8,8 0 0 1 802,223 V287 A8,8 0 0 1 794,295 H485 A8,8 0 0 1 477,287 V223 A8,8 0 0 1 485,215 Z" />
+      <text x="497" y="245" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Qdrant</text>
+      <text x="497" y="272" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">高性能向量数据库 · 语义相似度检索</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M485,310 H794 A8,8 0 0 1 802,318 V382 A8,8 0 0 1 794,390 H485 A8,8 0 0 1 477,382 V318 A8,8 0 0 1 485,310 Z" />
+      <text x="497" y="340" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">pgvector</text>
+      <text x="497" y="367" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">PostgreSQL扩展 · 混合检索能力</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M485,405 H794 A8,8 0 0 1 802,413 V477 A8,8 0 0 1 794,485 H485 A8,8 0 0 1 477,477 V413 A8,8 0 0 1 485,405 Z" />
+      <text x="497" y="435" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Redis</text>
+      <text x="497" y="462" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">高性能缓存 · 会话管理 + 查询缓存</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M485,500 H794 A8,8 0 0 1 802,508 V572 A8,8 0 0 1 794,580 H485 A8,8 0 0 1 477,572 V508 A8,8 0 0 1 485,500 Z" />
+      <text x="497" y="530" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Knowledge Graph</text>
+      <text x="497" y="557" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">实体关系图谱 · 增强检索精度</text>
+    </g>
+  </g>
+
+  
+  <g>
+    <path fill="#FFFFFF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M854,130 H1209 A10,10 0 0 1 1219,140 V665 A10,10 0 0 1 1209,675 H854 A10,10 0 0 1 844,665 V140 A10,10 0 0 1 854,130 Z" />
+    <path fill="url(#heroGrad)" d="M854,130 H1209 A10,10 0 0 1 1219,140 V180 A10,10 0 0 1 1209,190 H854 A10,10 0 0 1 844,180 V140 A10,10 0 0 1 854,130 Z" />
+    <rect x="844" y="180" width="375" height="10" fill="url(#heroGrad)" />
+    
+  <g transform="translate(869.0, 152.0)" fill="#FFFFFF">
+    <path d="M17 3.34a10 10 0 1 1 -15 8.66l.005 -.324a10 10 0 0 1 14.995 -8.336m-6.293 5.953a1 1 0 0 0 -1.414 0l-2 2a1 1 0 0 0 0 1.414l2 2a1 1 0 0 0 1.414 0l.083 -.094a1 1 0 0 0 -.083 -1.32l-1.292 -1.293l1.292 -1.293a1 1 0 0 0 0 -1.414m4 0a1 1 0 0 0 -1.414 0l-.083 .094a1 1 0 0 0 .083 1.32l1.292 1.293l-1.292 1.293a1 1 0 0 0 1.414 1.414l2 -2a1 1 0 0 0 0 -1.414z" />
+  </g>
+    <text x="904" y="170" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">工程 &amp; 部署</text>
+
+    <g>
+      <path fill="#F0F6FF" d="M877,215 H1186 A8,8 0 0 1 1194,223 V277 A8,8 0 0 1 1186,285 H877 A8,8 0 0 1 869,277 V223 A8,8 0 0 1 877,215 Z" />
+      <text x="889" y="243" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Python 3.12 + FastAPI</text>
+      <text x="889" y="268" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">后端框架 · 异步高性能 API</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M877,298 H1186 A8,8 0 0 1 1194,306 V360 A8,8 0 0 1 1186,368 H877 A8,8 0 0 1 869,360 V306 A8,8 0 0 1 877,298 Z" />
+      
+  <g transform="translate(889.0, 318.0) scale(0.75)" fill="#1565C0">
+    <path d="M7 21a1 1 0 0 1 0 -2h1v-2h-4a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-4v2h1a1 1 0 0 1 0 2zm7 -4h-4v2h4z" />
+  </g>
+      <text x="915" y="333" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">React 18 + TypeScript</text>
+      <text x="889" y="358" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">前端框架 · TailwindCSS 样式系统</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M877,381 H1186 A8,8 0 0 1 1194,389 V443 A8,8 0 0 1 1186,451 H877 A8,8 0 0 1 869,443 V389 A8,8 0 0 1 877,381 Z" />
+      
+  <g transform="translate(889.0, 401.0) scale(0.75)" fill="#1565C0">
+    <path d="M9 20a2 2 0 0 1 -2 2h-4a1 1 0 0 1 0 -2h4v-2.997l-.343 .001a1 1 0 0 1 -.117 -.007l-.105 -.001c-2.94 -.11 -5.317 -2.399 -5.43 -5.263l-.005 -.216c0 -2.747 2.08 -5.01 4.784 -5.417l.114 -.016l.07 -.181c.663 -1.62 2.056 -2.906 3.829 -3.518l.244 -.08c2.194 -.667 4.614 -.224 6.36 1.176c1.385 1.108 2.187 2.686 2.25 4.34l.004 .212l.091 .003c2.3 .107 4.143 1.961 4.25 4.27l.004 .211c0 2.478 -1.997 4.487 -4.465 4.487h-1.535v2.996h4a1 1 0 0 1 0 2h-4a2 2 0 0 1 -2 -2v-2.997h-2v3.997a1 1 0 0 1 -2 0v-3.997h-2z" />
+  </g>
+      <text x="915" y="416" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Docker Compose</text>
+      <text x="889" y="441" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">本地开发 · 一键启动全栈服务</text>
+    </g>
+
+    <g>
+      <path fill="#F0F6FF" d="M877,464 H1186 A8,8 0 0 1 1194,472 V526 A8,8 0 0 1 1186,534 H877 A8,8 0 0 1 869,526 V472 A8,8 0 0 1 877,464 Z" />
+      <text x="889" y="492" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Kubernetes</text>
+      <text x="889" y="517" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">生产部署 · 弹性伸缩 + 高可用</text>
+    </g>
+  </g>
+
+  
+  <rect x="0" y="700" width="1280" height="20" fill="#F0F6FF" />
+  <text x="1220" y="713" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="11" fill="#90A4AE">DocuMind AI · 技术选型</text>
+</svg>

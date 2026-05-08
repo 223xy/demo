@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#00ACC1"/>
+    </linearGradient>
+    <radialGradient id="bgOrb" cx="80%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgOrb2" cx="20%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#00ACC1" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Decorative orbs -->
+  <circle cx="1024" cy="140" r="360" fill="url(#bgOrb)"/>
+  <circle cx="256" cy="576" r="280" fill="url(#bgOrb2)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1280" height="6" fill="url(#heroGrad)"/>
+
+  <!-- Left decorative line -->
+  <rect x="100" y="140" width="4" height="400" rx="2" fill="url(#heroGrad)"/>
+
+  <!-- AI Icon -->
+  <use data-icon="tabler-filled/puzzle" x="100" y="220" width="52" height="52" fill="#1565C0"/>
+
+  <!-- Main Title -->
+  <text x="100" y="340" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="60" font-weight="bold" fill="#1565C0" letter-spacing="-1">DocuMind AI</text>
+
+  <!-- Subtitle -->
+  <text x="100" y="410" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="26" font-weight="normal" fill="#607D8B">基于多Agent协作与长链推理的智能文档理解平台</text>
+
+  <!-- Divider -->
+  <rect x="100" y="445" width="80" height="3" rx="1.5" fill="#00ACC1"/>
+
+  <!-- Description line -->
+  <text x="100" y="490" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" fill="#90A4AE">RAG 检索增强 + 6步长链推理引擎 + 6 Agent协作体系</text>
+
+  <!-- Right side decorative circle pattern -->
+  <circle cx="900" cy="300" r="160" fill="none" stroke="#1565C0" stroke-width="1" stroke-opacity="0.1"/>
+  <circle cx="900" cy="300" r="120" fill="none" stroke="#00ACC1" stroke-width="1" stroke-opacity="0.15"/>
+  <circle cx="900" cy="300" r="80" fill="none" stroke="#42A5F5" stroke-width="1" stroke-opacity="0.2"/>
+
+  <!-- Feature tags -->
+  <rect x="760" y="480" width="160" height="36" rx="18" fill="#F0F6FF"/>
+  <text x="840" y="503" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">长链推理</text>
+
+  <rect x="935" y="480" width="160" height="36" rx="18" fill="#F0F6FF"/>
+  <text x="1015" y="503" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">多Agent协作</text>
+
+  <rect x="848" y="530" width="160" height="36" rx="18" fill="#F0F6FF"/>
+  <text x="928" y="553" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">可信验证</text>
+
+  <!-- Bottom info bar -->
+  <rect x="0" y="680" width="1280" height="40" fill="#263238"/>
+  <text x="60" y="705" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#90A4AE">DocuMind AI · 智能文档理解平台</text>
+  <text x="1220" y="705" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#90A4AE">2026.05</text>
+</svg>

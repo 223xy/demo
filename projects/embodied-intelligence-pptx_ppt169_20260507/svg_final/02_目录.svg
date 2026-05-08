@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#42A5F5" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <rect x="0" y="0" width="1280" height="4" fill="url(#accentBar)" />
+  <text x="60" y="55" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">今日议程</text>
+  <text x="60" y="78" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Agenda · 5 Chapters</text>
+
+  
+  <path fill="#F5F7FA" d="M68,110 H572 A8,8 0 0 1 580,118 V164 A8,8 0 0 1 572,172 H68 A8,8 0 0 1 60,164 V118 A8,8 0 0 1 68,110 Z" />
+  <path fill="#1565C0" d="M62,110 H62 A2,2 0 0 1 64,112 V170 A2,2 0 0 1 62,172 H62 A2,2 0 0 1 60,170 V112 A2,2 0 0 1 62,110 Z" />
+  <text x="80" y="138" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#1565C0">01</text>
+  <text x="115" y="138" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">何为具身智能</text>
+  <text x="115" y="160" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">定义、核心假设与技术范式</text>
+
+  <path fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1" d="M68,186 H572 A8,8 0 0 1 580,194 V240 A8,8 0 0 1 572,248 H68 A8,8 0 0 1 60,240 V194 A8,8 0 0 1 68,186 Z" />
+  <text x="80" y="214" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#1565C0">02</text>
+  <text x="115" y="214" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">三大核心技术支柱</text>
+  <text x="115" y="236" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">感知 · 规划 · 控制</text>
+
+  <path fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1" d="M68,262 H572 A8,8 0 0 1 580,270 V316 A8,8 0 0 1 572,324 H68 A8,8 0 0 1 60,316 V270 A8,8 0 0 1 68,262 Z" />
+  <text x="80" y="290" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#1565C0">03</text>
+  <text x="115" y="290" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">代表性机器人平台</text>
+  <text x="115" y="312" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">全球具身智能硬件载体一览</text>
+
+  <path fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1" d="M68,338 H572 A8,8 0 0 1 580,346 V392 A8,8 0 0 1 572,400 H68 A8,8 0 0 1 60,392 V346 A8,8 0 0 1 68,338 Z" />
+  <text x="80" y="366" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#1565C0">04</text>
+  <text x="115" y="366" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">应用场景全景</text>
+  <text x="115" y="388" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">制造业 · 家庭服务 · 医疗健康</text>
+
+  <path fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1" d="M68,414 H572 A8,8 0 0 1 580,422 V468 A8,8 0 0 1 572,476 H68 A8,8 0 0 1 60,468 V422 A8,8 0 0 1 68,414 Z" />
+  <text x="80" y="442" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#1565C0">05</text>
+  <text x="115" y="442" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">未来发展趋势</text>
+  <text x="115" y="464" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">大模型融合 · 通用操作 · 低成本硬件</text>
+
+  
+  <path fill="#F5F7FA" d="M656,110 H1204 A16,16 0 0 1 1220,126 V514 A16,16 0 0 1 1204,530 H656 A16,16 0 0 1 640,514 V126 A16,16 0 0 1 656,110 Z" />
+  <circle cx="930" cy="260" r="80" fill="#1565C0" fill-opacity="0.08" />
+  <circle cx="930" cy="260" r="55" fill="#1565C0" fill-opacity="0.12" />
+  <circle cx="930" cy="260" r="30" fill="#1565C0" />
+  <text x="930" y="268" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="26" fill="#FFFFFF">EI</text>
+
+  <text x="930" y="370" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" font-weight="bold" fill="#212121">Embodied Intelligence</text>
+  <text x="930" y="395" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#757575">5 个章节 · 约 25 分钟</text>
+
+  
+  <text x="60" y="680" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">02 / 13</text>
+  <text x="1220" y="680" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">Agenda</text>
+</svg>

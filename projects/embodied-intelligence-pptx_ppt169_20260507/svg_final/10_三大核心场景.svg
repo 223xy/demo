@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <path fill="#1565C0" d="M62,40 H62 A2,2 0 0 1 64,42 V70 A2,2 0 0 1 62,72 H62 A2,2 0 0 1 60,70 V42 A2,2 0 0 1 62,40 Z" />
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">三大核心应用场景</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Scenarios — 制造业、家庭服务与医疗健康是最大的三个市场</text>
+
+  
+  <path fill="#F5F7FA" d="M72,130 H418 A12,12 0 0 1 430,142 V598 A12,12 0 0 1 418,610 H72 A12,12 0 0 1 60,598 V142 A12,12 0 0 1 72,130 Z" />
+  <path fill="#1565C0" d="M63,130 H427 A3,3 0 0 1 430,133 V133 A3,3 0 0 1 427,136 H63 A3,3 0 0 1 60,133 V133 A3,3 0 0 1 63,130 Z" />
+
+  
+  <g transform="translate(80.0, 175.0) scale(3.0)" fill="#1565C0">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M15 2V15H13V10H11V15H1V5L7 2H8V5L14 2H15ZM9 8H7V12H9V8ZM5 8H3V12H5V8Z" />
+  </g>
+
+  <text x="80" y="265" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="24" fill="#212121">制造业</text>
+  <text x="80" y="290" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">Manufacturing</text>
+
+  <path fill="#1565C0" fill-opacity="0.15" d="M82,310 H408 A2,2 0 0 1 410,312 V312 A2,2 0 0 1 408,314 H82 A2,2 0 0 1 80,312 V312 A2,2 0 0 1 82,310 Z" />
+
+  <text x="80" y="350" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="17" fill="#212121">最成熟落地场景</text>
+
+  <text x="80" y="385" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">柔性装配线适配</text>
+  <text x="80" y="415" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">AI视觉质量检测</text>
+  <text x="80" y="445" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">自主物流搬运</text>
+  <text x="80" y="475" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">Tesla/BMW 已部署人形</text>
+
+  <text x="80" y="520" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">结构化环境 · 任务明确</text>
+  <text x="80" y="545" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">ROI 清晰 · 最快规模化</text>
+
+  <path fill="#1565C0" d="M95,565 H165 A15,15 0 0 1 180,580 V580 A15,15 0 0 1 165,595 H95 A15,15 0 0 1 80,580 V580 A15,15 0 0 1 95,565 Z" />
+  <text x="130" y="585" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="13" fill="#FFFFFF">已落地</text>
+
+  
+  <path fill="#F5F7FA" d="M467,130 H813 A12,12 0 0 1 825,142 V598 A12,12 0 0 1 813,610 H467 A12,12 0 0 1 455,598 V142 A12,12 0 0 1 467,130 Z" />
+  <path fill="#42A5F5" d="M458,130 H822 A3,3 0 0 1 825,133 V133 A3,3 0 0 1 822,136 H458 A3,3 0 0 1 455,133 V133 A3,3 0 0 1 458,130 Z" />
+
+  
+  <g transform="translate(475.0, 175.0) scale(3.0)" fill="#42A5F5">
+    <path d="M1 6V15H6V11C6 9.89543 6.89543 9 8 9C9.10457 9 10 9.89543 10 11V15H15V6L8 0L1 6Z" />
+  </g>
+
+  <text x="475" y="265" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="24" fill="#212121">家庭服务</text>
+  <text x="475" y="290" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">Home Service</text>
+
+  <path fill="#42A5F5" fill-opacity="0.15" d="M477,310 H803 A2,2 0 0 1 805,312 V312 A2,2 0 0 1 803,314 H477 A2,2 0 0 1 475,312 V312 A2,2 0 0 1 477,310 Z" />
+
+  <text x="475" y="350" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="17" fill="#212121">万亿级市场潜力</text>
+
+  <text x="475" y="385" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">日常家务料理</text>
+  <text x="475" y="415" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">老人陪护与监测</text>
+  <text x="475" y="445" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">儿童教育与陪伴</text>
+  <text x="475" y="475" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">1X/Figure 加速家用研发</text>
+
+  <text x="475" y="520" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">非结构化环境 · 高度复杂</text>
+  <text x="475" y="545" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">安全性要求极高</text>
+
+  <path fill="#42A5F5" d="M490,565 H560 A15,15 0 0 1 575,580 V580 A15,15 0 0 1 560,595 H490 A15,15 0 0 1 475,580 V580 A15,15 0 0 1 490,565 Z" />
+  <text x="525" y="585" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="13" fill="#FFFFFF">快速成长</text>
+
+  
+  <path fill="#F5F7FA" d="M862,130 H1208 A12,12 0 0 1 1220,142 V598 A12,12 0 0 1 1208,610 H862 A12,12 0 0 1 850,598 V142 A12,12 0 0 1 862,130 Z" />
+  <path fill="#0D47A1" d="M853,130 H1217 A3,3 0 0 1 1220,133 V133 A3,3 0 0 1 1217,136 H853 A3,3 0 0 1 850,133 V133 A3,3 0 0 1 853,130 Z" />
+
+  
+  <g transform="translate(870.0, 175.0) scale(3.0)" fill="#0D47A1">
+    <path d="M1.24264 8.24264L8 15L14.7574 8.24264C15.553 7.44699 16 6.36786 16 5.24264V5.05234C16 2.8143 14.1857 1 11.9477 1C10.7166 1 9.55233 1.55959 8.78331 2.52086L8 3.5L7.21669 2.52086C6.44767 1.55959 5.28338 1 4.05234 1C1.8143 1 0 2.8143 0 5.05234V5.24264C0 6.36786 0.44699 7.44699 1.24264 8.24264Z" />
+  </g>
+
+  <text x="870" y="265" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="24" fill="#212121">医疗健康</text>
+  <text x="870" y="290" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#757575">Healthcare</text>
+
+  <path fill="#0D47A1" fill-opacity="0.15" d="M872,310 H1198 A2,2 0 0 1 1200,312 V312 A2,2 0 0 1 1198,314 H872 A2,2 0 0 1 870,312 V312 A2,2 0 0 1 872,310 Z" />
+
+  <text x="870" y="350" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="17" fill="#212121">高附加值刚需场景</text>
+
+  <text x="870" y="385" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">微创手术辅助</text>
+  <text x="870" y="415" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">术后康复训练</text>
+  <text x="870" y="445" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">药品智能配送</text>
+  <text x="870" y="475" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="17" fill="#212121">达芬奇已验证手术路径</text>
+
+  <text x="870" y="520" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">高精度 · 高可靠性要求</text>
+  <text x="870" y="545" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">伦理审批 · 法规壁垒高</text>
+
+  <path fill="#0D47A1" d="M885,565 H955 A15,15 0 0 1 970,580 V580 A15,15 0 0 1 955,595 H885 A15,15 0 0 1 870,580 V580 A15,15 0 0 1 885,565 Z" />
+  <text x="920" y="585" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="13" fill="#FFFFFF">高价值</text>
+
+  
+  <text x="640" y="660" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#BDBDBD">结构化环境先行 → 非结构化环境突破 → 通用具身智能终局</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">10 / 13</text>
+</svg>

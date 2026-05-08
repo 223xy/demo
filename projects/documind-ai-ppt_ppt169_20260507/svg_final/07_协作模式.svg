@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#00ACC1" />
+    </linearGradient>
+    <marker id="arrowBiRight" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1565C0" />
+    </marker>
+    <marker id="arrowBiLeft" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M8,0 L0,4 L8,8 Z" fill="#1565C0" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <text x="100" y="50" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="32" font-weight="bold" fill="#263238">多Agent协作模式</text>
+  <text x="100" y="78" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="15" fill="#607D8B">黑板架构（Blackboard Architecture）+ 关键设计决策</text>
+  <path fill="#1565C0" d="M101.50,92 H148.50 A1.50,1.50 0 0 1 150,93.50 V93.50 A1.50,1.50 0 0 1 148.50,95 H101.50 A1.50,1.50 0 0 1 100,93.50 V93.50 A1.50,1.50 0 0 1 101.50,92 Z" />
+
+  
+  
+  <text x="100" y="145" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1565C0">黑板架构</text>
+
+  <path fill="#F0F6FF" stroke="#1565C0" stroke-opacity="0.1" stroke-width="1" d="M108,170 H512 A8,8 0 0 1 520,178 V342 A8,8 0 0 1 512,350 H108 A8,8 0 0 1 100,342 V178 A8,8 0 0 1 108,170 Z" />
+
+  <circle cx="135" cy="205" r="6" fill="#1565C0" />
+  <text x="155" y="211" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" fill="#263238">所有Agent共享一个<tspan font-weight="bold" fill="#1565C0">AgentContext</tspan>（黑板）</text>
+
+  <circle cx="135" cy="250" r="6" fill="#1565C0" />
+  <text x="155" y="256" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" fill="#263238">每个Agent读取黑板当前状态 → 处理 → 写回</text>
+
+  <circle cx="135" cy="295" r="6" fill="#1565C0" />
+  <text x="155" y="301" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" fill="#263238">Orchestrator控制执行顺序和迭代策略</text>
+
+  <circle cx="135" cy="340" r="6" fill="#1565C0" />
+  <text x="155" y="346" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" fill="#263238">Critic负责质量把关，触发最多<tspan font-weight="bold" fill="#1565C0">3轮迭代</tspan></text>
+
+  
+  <text x="100" y="400" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1565C0">关键设计决策</text>
+
+  <path fill="#FFFFFF" stroke="#B0BEC5" stroke-opacity="0.2" stroke-width="1" d="M108,425 H512 A8,8 0 0 1 520,433 V682 A8,8 0 0 1 512,690 H108 A8,8 0 0 1 100,682 V433 A8,8 0 0 1 108,425 Z" />
+
+  
+  <path fill="#F0F6FF" d="M126,445 H494 A6,6 0 0 1 500,451 V494 A6,6 0 0 1 494,500 H126 A6,6 0 0 1 120,494 V451 A6,6 0 0 1 126,445 Z" />
+  
+  <g transform="translate(135.0, 460.0) scale(0.9166666666666666)" fill="#1565C0">
+    <path d="M12 4c4.29 0 7.863 2.429 10.665 7.154l.22 .379l.045 .1l.03 .083l.014 .055l.014 .082l.011 .1v.11l-.014 .111a.992 .992 0 0 1 -.026 .11l-.039 .108l-.036 .075l-.016 .03c-2.764 4.836 -6.3 7.38 -10.555 7.499l-.313 .004c-4.396 0 -8.037 -2.549 -10.868 -7.504a1 1 0 0 1 0 -.992c2.831 -4.955 6.472 -7.504 10.868 -7.504zm0 5a3 3 0 1 0 0 6a3 3 0 0 0 0 -6" />
+  </g>
+  <text x="170" y="468" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#263238">推理链透明度</text>
+  <text x="170" y="490" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">每步都有可审计的中间输出，用户可追溯答案生成过程</text>
+
+  
+  <path fill="#F0F6FF" d="M126,512 H494 A6,6 0 0 1 500,518 V561 A6,6 0 0 1 494,567 H126 A6,6 0 0 1 120,561 V518 A6,6 0 0 1 126,512 Z" />
+  
+  <g transform="translate(135.0, 527.0) scale(0.9166666666666666)" fill="#1565C0">
+    <path d="M14 3.072a8 8 0 0 1 2.32 11.834l5.387 5.387a1 1 0 0 1 -1.414 1.414l-5.388 -5.387a8 8 0 1 1 -.905 -13.249" />
+  </g>
+  <text x="170" y="535" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#263238">多策略检索融合</text>
+  <text x="170" y="557" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">向量检索（语义）+ BM25（关键词）+ 知识图谱（关系）互补</text>
+
+  
+  <path fill="#F0F6FF" d="M126,579 H494 A6,6 0 0 1 500,585 V628 A6,6 0 0 1 494,634 H126 A6,6 0 0 1 120,628 V585 A6,6 0 0 1 126,579 Z" />
+  
+  <g transform="translate(135.0, 594.0) scale(0.9166666666666666)" fill="#1565C0">
+    <path d="M14.647 4.081a.724 .724 0 0 0 1.08 .448c2.439 -1.485 5.23 1.305 3.745 3.744a.724 .724 0 0 0 .447 1.08c2.775 .673 2.775 4.62 0 5.294a.724 .724 0 0 0 -.448 1.08c1.485 2.439 -1.305 5.23 -3.744 3.745a.724 .724 0 0 0 -1.08 .447c-.673 2.775 -4.62 2.775 -5.294 0a.724 .724 0 0 0 -1.08 -.448c-2.439 1.485 -5.23 -1.305 -3.745 -3.744a.724 .724 0 0 0 -.447 -1.08c-2.775 -.673 -2.775 -4.62 0 -5.294a.724 .724 0 0 0 .448 -1.08c-1.485 -2.439 1.305 -5.23 3.744 -3.745a.722 .722 0 0 0 1.08 -.447c.673 -2.775 4.62 -2.775 5.294 0zm-2.647 4.919a3 3 0 1 0 0 6a3 3 0 0 0 0 -6" />
+  </g>
+  <text x="170" y="602" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#263238">自我批判机制</text>
+  <text x="170" y="624" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="14" fill="#607D8B">Critic检查完整性后决定是否触发重新检索或重新分析</text>
+
+  
+  <path fill="#F0F6FF" d="M126,646 H494 A6,6 0 0 1 500,652 V670 A6,6 0 0 1 494,676 H126 A6,6 0 0 1 120,670 V652 A6,6 0 0 1 126,646 Z" />
+  
+  <g transform="translate(135.0, 654.0) scale(0.75)" fill="#00ACC1">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+  <text x="165" y="668" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#263238">置信度量化 — 每步输出分数，最终答案附带可信度评级</text>
+
+  
+  <path fill="#F0F6FF" stroke="#1565C0" stroke-opacity="0.08" stroke-width="1" d="M570,130 H1210 A10,10 0 0 1 1220,140 V680 A10,10 0 0 1 1210,690 H570 A10,10 0 0 1 560,680 V140 A10,10 0 0 1 570,130 Z" />
+
+  <text x="890" y="170" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">Agent协作流程</text>
+
+  
+  
+  <path fill="url(#heroGrad)" d="M755,195 H1025 A25,25 0 0 1 1050,220 V220 A25,25 0 0 1 1025,245 H755 A25,25 0 0 1 730,220 V220 A25,25 0 0 1 755,195 Z" />
+  <text x="890" y="226" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Orchestrator · 任务分解</text>
+
+  
+  <line x1="890" y1="245" x2="890" y2="275" stroke="#1565C0" stroke-width="1.5" marker-end="url(#arrowBiRight)" />
+
+  
+  <path fill="#FFFFFF" stroke="#1565C0" stroke-opacity="0.2" stroke-width="1" d="M608,285 H812 A8,8 0 0 1 820,293 V332 A8,8 0 0 1 812,340 H608 A8,8 0 0 1 600,332 V293 A8,8 0 0 1 608,285 Z" />
+  <text x="710" y="310" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1565C0">Retriever</text>
+  <text x="710" y="330" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#607D8B">多策略检索</text>
+
+  <line x1="820" y1="312" x2="850" y2="312" stroke="#1565C0" stroke-width="1.5" marker-end="url(#arrowBiRight)" stroke-opacity="0.4" />
+
+  <path fill="#FFFFFF" stroke="#1565C0" stroke-opacity="0.2" stroke-width="1" d="M863,285 H1067 A8,8 0 0 1 1075,293 V332 A8,8 0 0 1 1067,340 H863 A8,8 0 0 1 855,332 V293 A8,8 0 0 1 863,285 Z" />
+  <text x="965" y="310" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1565C0">Analyzer</text>
+  <text x="965" y="330" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#607D8B">深度分析推理</text>
+
+  
+  <line x1="965" y1="340" x2="965" y2="370" stroke="#1565C0" stroke-width="1.5" marker-end="url(#arrowBiRight)" stroke-opacity="0.4" />
+
+  
+  <path fill="#FFFFFF" stroke="#00ACC1" stroke-opacity="0.3" stroke-width="1" d="M863,380 H1067 A8,8 0 0 1 1075,388 V427 A8,8 0 0 1 1067,435 H863 A8,8 0 0 1 855,427 V388 A8,8 0 0 1 863,380 Z" />
+  <text x="965" y="405" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#00ACC1">Verifier</text>
+  <text x="965" y="425" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#607D8B">交叉验证</text>
+
+  
+  <line x1="965" y1="435" x2="965" y2="465" stroke="#00ACC1" stroke-width="1.5" marker-end="url(#arrowBiRight)" stroke-opacity="0.4" />
+
+  
+  <path fill="#FFFFFF" stroke="#00ACC1" stroke-opacity="0.3" stroke-width="1" d="M863,475 H1067 A8,8 0 0 1 1075,483 V522 A8,8 0 0 1 1067,530 H863 A8,8 0 0 1 855,522 V483 A8,8 0 0 1 863,475 Z" />
+  <text x="965" y="500" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#00ACC1">Synthesizer</text>
+  <text x="965" y="520" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#607D8B">综合生成答案</text>
+
+  
+  <path fill="#FFFFFF" stroke="#E65100" stroke-opacity="0.3" stroke-width="1" d="M608,430 H812 A8,8 0 0 1 820,438 V477 A8,8 0 0 1 812,485 H608 A8,8 0 0 1 600,477 V438 A8,8 0 0 1 608,430 Z" />
+  <text x="710" y="455" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="17" font-weight="bold" fill="#E65100">Critic</text>
+  <text x="710" y="475" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="13" fill="#607D8B">自我批判 · 迭代</text>
+
+  
+  <line x1="600" y1="457" x2="520" y2="457" stroke="#E65100" stroke-width="1.5" stroke-dasharray="6,3" marker-end="url(#arrowBiLeft)" stroke-opacity="0.5" />
+  <line x1="520" y1="457" x2="520" y2="312" stroke="#E65100" stroke-width="1.5" stroke-dasharray="6,3" stroke-opacity="0.5" />
+  <line x1="520" y1="312" x2="600" y2="312" stroke="#E65100" stroke-width="1.5" stroke-dasharray="6,3" marker-end="url(#arrowBiRight)" stroke-opacity="0.5" />
+  <text x="500" y="390" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="12" fill="#E65100">&lt;= 3轮</text>
+
+  
+  <path fill="#1565C0" fill-opacity="0.08" stroke="#1565C0" stroke-opacity="0.15" stroke-width="1" d="M717,565 H1063 A17,17 0 0 1 1080,582 V583 A17,17 0 0 1 1063,600 H717 A17,17 0 0 1 700,583 V582 A17,17 0 0 1 717,565 Z" />
+  <text x="890" y="588" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1565C0">AgentContext · 共享黑板</text>
+
+  
+  <line x1="710" y1="565" x2="710" y2="550" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.4" />
+  <line x1="965" y1="565" x2="965" y2="550" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.4" />
+
+  
+  <rect x="0" y="700" width="1280" height="20" fill="#F0F6FF" />
+  <text x="1220" y="713" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, Arial, sans-serif" font-size="11" fill="#90A4AE">DocuMind AI · 多Agent协作</text>
+</svg>

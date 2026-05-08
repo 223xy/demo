@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <rect x="60" y="40" width="4" height="32" rx="2" fill="#1565C0"/>
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">全球具身智能平台一览</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Platforms — 从双足人形到灵巧机械臂，硬件形态决定能力边界</text>
+
+  <!-- 2x3 Grid -->
+  <!-- Row 1 -->
+  <rect x="60" y="120" width="370" height="130" rx="10" fill="#F5F7FA"/>
+  <rect x="60" y="120" width="6" height="130" rx="3" fill="#1565C0"/>
+  <text x="90" y="160" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">Tesla Optimus</text>
+  <text x="90" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">双足人形 · 通用操作 · FSD 视觉迁移</text>
+  <text x="90" y="210" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">工厂验证中 · 自研电机</text>
+  <circle cx="400" cy="185" r="20" fill="#1565C0" fill-opacity="0.08"/>
+  <text x="400" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1565C0">01</text>
+
+  <rect x="455" y="120" width="370" height="130" rx="10" fill="#F5F7FA"/>
+  <rect x="455" y="120" width="6" height="130" rx="3" fill="#42A5F5"/>
+  <text x="485" y="160" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">Boston Dynamics Atlas</text>
+  <text x="485" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">液压→全电动 · 高动态运动 · 全身协调</text>
+  <text x="485" y="210" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">工业场景试点 · 全球运动能力标杆</text>
+  <circle cx="795" cy="185" r="20" fill="#42A5F5" fill-opacity="0.08"/>
+  <text x="795" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#42A5F5">02</text>
+
+  <rect x="850" y="120" width="370" height="130" rx="10" fill="#F5F7FA"/>
+  <rect x="850" y="120" width="6" height="130" rx="3" fill="#0D47A1"/>
+  <text x="880" y="160" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">Figure 02</text>
+  <text x="880" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">人形 · OpenAI 模型驱动 · 灵巧手操作</text>
+  <text x="880" y="210" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">宝马工厂部署 · 端到端神经网络</text>
+  <circle cx="1190" cy="185" r="20" fill="#0D47A1" fill-opacity="0.08"/>
+  <text x="1190" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#0D47A1">03</text>
+
+  <!-- Row 2 -->
+  <rect x="60" y="270" width="370" height="130" rx="10" fill="#F5F7FA"/>
+  <rect x="60" y="270" width="6" height="130" rx="3" fill="#1565C0"/>
+  <text x="90" y="310" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">宇树 H1 / G1</text>
+  <text x="90" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">国产双足人形 · 低成本 · 开放SDK生态</text>
+  <text x="90" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">自研关节电机 · 开发者友好</text>
+  <circle cx="400" cy="335" r="20" fill="#1565C0" fill-opacity="0.08"/>
+  <text x="400" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1565C0">04</text>
+
+  <rect x="455" y="270" width="370" height="130" rx="10" fill="#F5F7FA"/>
+  <rect x="455" y="270" width="6" height="130" rx="3" fill="#42A5F5"/>
+  <text x="485" y="310" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">智元 AgiBot</text>
+  <text x="485" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">通用人形机器人平台 · 灵巧手</text>
+  <text x="485" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">全身操作能力 · 数据驱动迭代</text>
+  <circle cx="795" cy="335" r="20" fill="#42A5F5" fill-opacity="0.08"/>
+  <text x="795" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#42A5F5">05</text>
+
+  <rect x="850" y="270" width="370" height="130" rx="10" fill="#F5F7FA"/>
+  <rect x="850" y="270" width="6" height="130" rx="3" fill="#0D47A1"/>
+  <text x="880" y="310" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">1X NEO</text>
+  <text x="880" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">轻量级家庭人形 · 安全驱动</text>
+  <text x="880" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">家用场景 · 软性材料包裹</text>
+  <circle cx="1190" cy="335" r="20" fill="#0D47A1" fill-opacity="0.08"/>
+  <text x="1190" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#0D47A1">06</text>
+
+  <!-- Bottom insight -->
+  <rect x="60" y="430" width="1160" height="80" rx="10" fill="#F5F7FA"/>
+  <text x="640" y="465" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">趋势：从专用系统走向通用平台，硬件成本从百万级降至十万级</text>
+  <text x="640" y="492" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">中美双引擎驱动，2025-2026 年进入密集产品化阶段</text>
+
+  <!-- Footer -->
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">08 / 13</text>
+</svg>

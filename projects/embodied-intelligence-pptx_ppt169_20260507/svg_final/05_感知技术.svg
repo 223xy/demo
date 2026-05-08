@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <path fill="#1565C0" d="M62,40 H62 A2,2 0 0 1 64,42 V70 A2,2 0 0 1 62,72 H62 A2,2 0 0 1 60,70 V42 A2,2 0 0 1 62,40 Z" />
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">感知：机器理解世界的入口</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Perception — 多模态感知系统赋予机器人理解物理环境的能力</text>
+
+  
+  <path fill="#F5F7FA" d="M66,120 H754 A6,6 0 0 1 760,126 V174 A6,6 0 0 1 754,180 H66 A6,6 0 0 1 60,174 V126 A6,6 0 0 1 66,120 Z" />
+  <text x="90" y="145" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">从像素到语义，从触觉到力觉</text>
+  <text x="90" y="167" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">现代感知栈融合多种传感器，构建对物理世界的完整理解</text>
+
+  
+  <path fill="#F5F7FA" d="M68,200 H392 A8,8 0 0 1 400,208 V312 A8,8 0 0 1 392,320 H68 A8,8 0 0 1 60,312 V208 A8,8 0 0 1 68,200 Z" />
+  
+  <g transform="translate(80.0, 230.0) scale(2.0)" fill="#1565C0">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M0 8L3.07945 4.30466C4.29638 2.84434 6.09909 2 8 2C9.90091 2 11.7036 2.84434 12.9206 4.30466L16 8L12.9206 11.6953C11.7036 13.1557 9.90091 14 8 14C6.09909 14 4.29638 13.1557 3.07945 11.6953L0 8ZM8 11C9.65685 11 11 9.65685 11 8C11 6.34315 9.65685 5 8 5C6.34315 5 5 6.34315 5 8C5 9.65685 6.34315 11 8 11Z" />
+  </g>
+  <text x="125" y="240" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">视觉感知</text>
+  <text x="125" y="262" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">RGB-D 深度相机 · 激光雷达</text>
+  <text x="125" y="282" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">目标检测 · 语义分割 · 姿态估计</text>
+
+  <path fill="#F5F7FA" d="M428,200 H752 A8,8 0 0 1 760,208 V312 A8,8 0 0 1 752,320 H428 A8,8 0 0 1 420,312 V208 A8,8 0 0 1 428,200 Z" />
+  
+  <g transform="translate(440.0, 230.0) scale(2.0)" fill="#1565C0">
+    <path d="M0.0393066 10.1607L3.98955 14.1109C5.19911 15.3205 6.83963 16 8.55021 16C12.1123 16 15 13.1124 15 9.55026L15 2H13V6H11V0L9 2.38497e-08V6H7V1L5 1L4.99995 10.8787L2.16063 8.03934L0.0393066 10.1607Z" />
+  </g>
+  <text x="485" y="240" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">触觉与力觉</text>
+  <text x="485" y="262" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">触觉阵列传感器 · 力矩传感器</text>
+  <text x="485" y="282" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">抓取力反馈 · 接触状态检测</text>
+
+  <path fill="#F5F7FA" d="M68,335 H392 A8,8 0 0 1 400,343 V447 A8,8 0 0 1 392,455 H68 A8,8 0 0 1 60,447 V343 A8,8 0 0 1 68,335 Z" />
+  
+  <g transform="translate(80.0, 365.0) scale(2.0)" fill="#1565C0">
+    <path d="M4 2L0 1V14L4 15V2Z" />
+    <path d="M16 2L12 1V14L16 15V2Z" />
+    <path d="M10 1L6 2V15L10 14V1Z" />
+  </g>
+  <text x="125" y="375" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">空间感知</text>
+  <text x="125" y="397" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">SLAM · 3D 重建 · 导航建图</text>
+  <text x="125" y="417" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">IMU 惯性导航融合</text>
+
+  <path fill="#F5F7FA" d="M428,335 H752 A8,8 0 0 1 760,343 V447 A8,8 0 0 1 752,455 H428 A8,8 0 0 1 420,447 V343 A8,8 0 0 1 428,335 Z" />
+  
+  <g transform="translate(440.0, 365.0) scale(2.0)" fill="#1565C0">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M5 11.5V14.5L6.5 16H9.5L11 14.5V11.5L12.2396 10.2604C13.3668 9.13324 14 7.60141 14 6.00736C14 2.69365 11.3137 0 8 0C4.68629 0 2 2.69365 2 6.00736C2 7.60141 2.63324 9.13324 3.76041 10.2604L5 11.5ZM7 9.87398V6H9V9.87398C10.7252 9.42994 12 7.86384 12 6C12 3.79086 10.2091 2 8 2C5.79086 2 4 3.79086 4 6C4 7.86384 5.27477 9.42994 7 9.87398Z" />
+  </g>
+  <text x="485" y="375" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="20" fill="#212121">语义理解</text>
+  <text x="485" y="397" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">VLM 视觉语言模型</text>
+  <text x="485" y="417" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">自然语言 → 场景语义映射</text>
+
+  
+  <path fill="#F5F7FA" d="M812,120 H1208 A12,12 0 0 1 1220,132 V443 A12,12 0 0 1 1208,455 H812 A12,12 0 0 1 800,443 V132 A12,12 0 0 1 812,120 Z" />
+  <path fill="#1565C0" d="M803,120 H1217 A3,3 0 0 1 1220,123 V123 A3,3 0 0 1 1217,126 H803 A3,3 0 0 1 800,123 V123 A3,3 0 0 1 803,120 Z" />
+
+  <text x="840" y="170" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="22" fill="#1565C0">Key Insight</text>
+
+  <text x="840" y="220" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="20" fill="#212121">感知不是被动接收数据，</text>
+  <text x="840" y="250" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="20" fill="#212121">而是主动探索世界的过程。</text>
+
+  <line x1="840" y1="280" x2="1180" y2="280" stroke="#E0E0E0" stroke-width="1" />
+
+  <text x="840" y="315" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#757575">多模态融合是具身感知的核心</text>
+  <text x="840" y="345" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#757575">VLM 突破让机器人理解场景语义</text>
+  <text x="840" y="375" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#757575">触觉是灵巧操作的感知基础</text>
+  <text x="840" y="405" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#757575">主动感知 (Active Perception) 范式</text>
+
+  
+  <path fill="#F5F7FA" d="M68,490 H1212 A8,8 0 0 1 1220,498 V612 A8,8 0 0 1 1212,620 H68 A8,8 0 0 1 60,612 V498 A8,8 0 0 1 68,490 Z" />
+  <text x="640" y="520" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">传感器融合管道</text>
+
+  <path fill="#1565C0" fill-opacity="0.1" d="M96,545 H264 A6,6 0 0 1 270,551 V589 A6,6 0 0 1 264,595 H96 A6,6 0 0 1 90,589 V551 A6,6 0 0 1 96,545 Z" />
+  <text x="180" y="575" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#1565C0">RGB-D 相机</text>
+
+  <text x="300" y="575" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#BDBDBD">→</text>
+
+  <path fill="#1565C0" fill-opacity="0.1" d="M336,545 H504 A6,6 0 0 1 510,551 V589 A6,6 0 0 1 504,595 H336 A6,6 0 0 1 330,589 V551 A6,6 0 0 1 336,545 Z" />
+  <text x="420" y="575" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#1565C0">触觉阵列</text>
+
+  <text x="540" y="575" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#BDBDBD">→</text>
+
+  <path fill="#1565C0" fill-opacity="0.1" d="M576,545 H744 A6,6 0 0 1 750,551 V589 A6,6 0 0 1 744,595 H576 A6,6 0 0 1 570,589 V551 A6,6 0 0 1 576,545 Z" />
+  <text x="660" y="575" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#1565C0">LiDAR / IMU</text>
+
+  <text x="780" y="575" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#BDBDBD">→</text>
+
+  <path fill="#42A5F5" fill-opacity="0.15" d="M816,545 H984 A6,6 0 0 1 990,551 V589 A6,6 0 0 1 984,595 H816 A6,6 0 0 1 810,589 V551 A6,6 0 0 1 816,545 Z" />
+  <text x="900" y="575" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#42A5F5">多模态融合</text>
+
+  <text x="1020" y="575" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#BDBDBD">→</text>
+
+  <path fill="#0D47A1" fill-opacity="0.12" d="M1056,545 H1184 A6,6 0 0 1 1190,551 V589 A6,6 0 0 1 1184,595 H1056 A6,6 0 0 1 1050,589 V551 A6,6 0 0 1 1056,545 Z" />
+  <text x="1120" y="575" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" fill="#0D47A1">场景理解</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">05 / 13</text>
+</svg>

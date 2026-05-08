@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <path fill="#1565C0" d="M62,40 H62 A2,2 0 0 1 64,42 V70 A2,2 0 0 1 62,72 H62 A2,2 0 0 1 60,70 V42 A2,2 0 0 1 62,40 Z" />
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">三大核心技术支柱</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Core Architecture — 感知、规划与控制构成完整闭环</text>
+
+  
+  <path fill="#F5F7FA" d="M72,130 H418 A12,12 0 0 1 430,142 V618 A12,12 0 0 1 418,630 H72 A12,12 0 0 1 60,618 V142 A12,12 0 0 1 72,130 Z" />
+  <path fill="#1565C0" d="M63,130 H427 A3,3 0 0 1 430,133 V133 A3,3 0 0 1 427,136 H63 A3,3 0 0 1 60,133 V133 A3,3 0 0 1 63,130 Z" />
+  
+  <g transform="translate(80.0, 170.0) scale(3.0)" fill="#1565C0">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M0 8L3.07945 4.30466C4.29638 2.84434 6.09909 2 8 2C9.90091 2 11.7036 2.84434 12.9206 4.30466L16 8L12.9206 11.6953C11.7036 13.1557 9.90091 14 8 14C6.09909 14 4.29638 13.1557 3.07945 11.6953L0 8ZM8 11C9.65685 11 11 9.65685 11 8C11 6.34315 9.65685 5 8 5C6.34315 5 5 6.34315 5 8C5 9.65685 6.34315 11 8 11Z" />
+  </g>
+  <text x="80" y="255" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="26" fill="#212121">感知</text>
+  <text x="80" y="280" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#1565C0">Perception</text>
+  <line x1="80" y1="300" x2="390" y2="300" stroke="#E0E0E0" stroke-width="1" />
+  <text x="80" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">多模态传感器融合</text>
+  <text x="80" y="365" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">视觉 · 触觉 · 力觉</text>
+  <text x="80" y="395" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">VLM 语义场景理解</text>
+  <text x="80" y="425" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">RGB-D + LiDAR + IMU</text>
+  <text x="80" y="470" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">让机器理解物理世界</text>
+
+  
+  <path fill="#F5F7FA" d="M467,130 H813 A12,12 0 0 1 825,142 V618 A12,12 0 0 1 813,630 H467 A12,12 0 0 1 455,618 V142 A12,12 0 0 1 467,130 Z" />
+  <path fill="#42A5F5" d="M458,130 H822 A3,3 0 0 1 825,133 V133 A3,3 0 0 1 822,136 H458 A3,3 0 0 1 455,133 V133 A3,3 0 0 1 458,130 Z" />
+  
+  <g transform="translate(475.0, 170.0) scale(3.0)" fill="#42A5F5">
+    <path d="M5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1C4.10457 1 5 1.89543 5 3Z" />
+    <path d="M15 13C15 14.1046 14.1046 15 13 15C11.8954 15 11 14.1046 11 13C11 11.8954 11.8954 11 13 11C14.1046 11 15 11.8954 15 13Z" />
+    <path d="M9 4.5C9 3.67157 9.67157 3 10.5 3C11.3284 3 12 3.67157 12 4.5V9H14V4.5C14 2.567 12.433 1 10.5 1C8.567 1 7 2.567 7 4.5V11.5C7 12.3284 6.32843 13 5.5 13C4.67157 13 4 12.3284 4 11.5V7H2V11.5C2 13.433 3.567 15 5.5 15C7.433 15 9 13.433 9 11.5V4.5Z" />
+  </g>
+  <text x="475" y="255" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="26" fill="#212121">规划</text>
+  <text x="475" y="280" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#42A5F5">Planning</text>
+  <line x1="475" y1="300" x2="785" y2="300" stroke="#E0E0E0" stroke-width="1" />
+  <text x="475" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">LLM 任务分解与推理</text>
+  <text x="475" y="365" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">任务与运动规划 (TAMP)</text>
+  <text x="475" y="395" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">路径规划 · 轨迹生成</text>
+  <text x="475" y="425" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">动态重规划与容错</text>
+  <text x="475" y="470" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">从目标到可执行步骤</text>
+
+  
+  <path fill="#F5F7FA" d="M862,130 H1208 A12,12 0 0 1 1220,142 V618 A12,12 0 0 1 1208,630 H862 A12,12 0 0 1 850,618 V142 A12,12 0 0 1 862,130 Z" />
+  <path fill="#0D47A1" d="M853,130 H1217 A3,3 0 0 1 1220,133 V133 A3,3 0 0 1 1217,136 H853 A3,3 0 0 1 850,133 V133 A3,3 0 0 1 853,130 Z" />
+  
+  <g transform="translate(870.0, 170.0) scale(3.0)" fill="#0D47A1">
+    <path d="M0.0393066 10.1607L3.98955 14.1109C5.19911 15.3205 6.83963 16 8.55021 16C12.1123 16 15 13.1124 15 9.55026L15 2H13V6H11V0L9 2.38497e-08V6H7V1L5 1L4.99995 10.8787L2.16063 8.03934L0.0393066 10.1607Z" />
+  </g>
+  <text x="870" y="255" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="26" fill="#212121">控制</text>
+  <text x="870" y="280" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#0D47A1">Control</text>
+  <line x1="870" y1="300" x2="1180" y2="300" stroke="#E0E0E0" stroke-width="1" />
+  <text x="870" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">精细电机控制</text>
+  <text x="870" y="365" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">力控 · 阻抗控制 · 导纳控制</text>
+  <text x="870" y="395" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">模型预测控制 (MPC)</text>
+  <text x="870" y="425" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#212121">Sim-to-Real 策略迁移</text>
+  <text x="870" y="470" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">将计划变为毫秒级动作</text>
+
+  
+  <text x="640" y="670" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#BDBDBD">Perception → Planning → Control → Perception → …</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">04 / 13</text>
+</svg>

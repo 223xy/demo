@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <path fill="#1565C0" d="M62,40 H62 A2,2 0 0 1 64,42 V70 A2,2 0 0 1 62,72 H62 A2,2 0 0 1 60,70 V42 A2,2 0 0 1 62,40 Z" />
+  <text x="78" y="65" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="32" fill="#212121">全球具身智能平台一览</text>
+  <text x="78" y="88" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">Platforms — 从双足人形到灵巧机械臂，硬件形态决定能力边界</text>
+
+  
+  
+  <path fill="#F5F7FA" d="M70,120 H420 A10,10 0 0 1 430,130 V240 A10,10 0 0 1 420,250 H70 A10,10 0 0 1 60,240 V130 A10,10 0 0 1 70,120 Z" />
+  <path fill="#1565C0" d="M63,120 H63 A3,3 0 0 1 66,123 V247 A3,3 0 0 1 63,250 H63 A3,3 0 0 1 60,247 V123 A3,3 0 0 1 63,120 Z" />
+  <text x="90" y="160" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">Tesla Optimus</text>
+  <text x="90" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">双足人形 · 通用操作 · FSD 视觉迁移</text>
+  <text x="90" y="210" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">工厂验证中 · 自研电机</text>
+  <circle cx="400" cy="185" r="20" fill="#1565C0" fill-opacity="0.08" />
+  <text x="400" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1565C0">01</text>
+
+  <path fill="#F5F7FA" d="M465,120 H815 A10,10 0 0 1 825,130 V240 A10,10 0 0 1 815,250 H465 A10,10 0 0 1 455,240 V130 A10,10 0 0 1 465,120 Z" />
+  <path fill="#42A5F5" d="M458,120 H458 A3,3 0 0 1 461,123 V247 A3,3 0 0 1 458,250 H458 A3,3 0 0 1 455,247 V123 A3,3 0 0 1 458,120 Z" />
+  <text x="485" y="160" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">Boston Dynamics Atlas</text>
+  <text x="485" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">液压→全电动 · 高动态运动 · 全身协调</text>
+  <text x="485" y="210" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">工业场景试点 · 全球运动能力标杆</text>
+  <circle cx="795" cy="185" r="20" fill="#42A5F5" fill-opacity="0.08" />
+  <text x="795" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#42A5F5">02</text>
+
+  <path fill="#F5F7FA" d="M860,120 H1210 A10,10 0 0 1 1220,130 V240 A10,10 0 0 1 1210,250 H860 A10,10 0 0 1 850,240 V130 A10,10 0 0 1 860,120 Z" />
+  <path fill="#0D47A1" d="M853,120 H853 A3,3 0 0 1 856,123 V247 A3,3 0 0 1 853,250 H853 A3,3 0 0 1 850,247 V123 A3,3 0 0 1 853,120 Z" />
+  <text x="880" y="160" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">Figure 02</text>
+  <text x="880" y="185" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">人形 · OpenAI 模型驱动 · 灵巧手操作</text>
+  <text x="880" y="210" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">宝马工厂部署 · 端到端神经网络</text>
+  <circle cx="1190" cy="185" r="20" fill="#0D47A1" fill-opacity="0.08" />
+  <text x="1190" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#0D47A1">03</text>
+
+  
+  <path fill="#F5F7FA" d="M70,270 H420 A10,10 0 0 1 430,280 V390 A10,10 0 0 1 420,400 H70 A10,10 0 0 1 60,390 V280 A10,10 0 0 1 70,270 Z" />
+  <path fill="#1565C0" d="M63,270 H63 A3,3 0 0 1 66,273 V397 A3,3 0 0 1 63,400 H63 A3,3 0 0 1 60,397 V273 A3,3 0 0 1 63,270 Z" />
+  <text x="90" y="310" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">宇树 H1 / G1</text>
+  <text x="90" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">国产双足人形 · 低成本 · 开放SDK生态</text>
+  <text x="90" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">自研关节电机 · 开发者友好</text>
+  <circle cx="400" cy="335" r="20" fill="#1565C0" fill-opacity="0.08" />
+  <text x="400" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1565C0">04</text>
+
+  <path fill="#F5F7FA" d="M465,270 H815 A10,10 0 0 1 825,280 V390 A10,10 0 0 1 815,400 H465 A10,10 0 0 1 455,390 V280 A10,10 0 0 1 465,270 Z" />
+  <path fill="#42A5F5" d="M458,270 H458 A3,3 0 0 1 461,273 V397 A3,3 0 0 1 458,400 H458 A3,3 0 0 1 455,397 V273 A3,3 0 0 1 458,270 Z" />
+  <text x="485" y="310" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">智元 AgiBot</text>
+  <text x="485" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">通用人形机器人平台 · 灵巧手</text>
+  <text x="485" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">全身操作能力 · 数据驱动迭代</text>
+  <circle cx="795" cy="335" r="20" fill="#42A5F5" fill-opacity="0.08" />
+  <text x="795" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#42A5F5">05</text>
+
+  <path fill="#F5F7FA" d="M860,270 H1210 A10,10 0 0 1 1220,280 V390 A10,10 0 0 1 1210,400 H860 A10,10 0 0 1 850,390 V280 A10,10 0 0 1 860,270 Z" />
+  <path fill="#0D47A1" d="M853,270 H853 A3,3 0 0 1 856,273 V397 A3,3 0 0 1 853,400 H853 A3,3 0 0 1 850,397 V273 A3,3 0 0 1 853,270 Z" />
+  <text x="880" y="310" font-family="Georgia, 'Microsoft YaHei', 'PingFang SC', serif" font-weight="bold" font-size="20" fill="#212121">1X NEO</text>
+  <text x="880" y="335" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">轻量级家庭人形 · 安全驱动</text>
+  <text x="880" y="360" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="14" fill="#BDBDBD">家用场景 · 软性材料包裹</text>
+  <circle cx="1190" cy="335" r="20" fill="#0D47A1" fill-opacity="0.08" />
+  <text x="1190" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#0D47A1">06</text>
+
+  
+  <path fill="#F5F7FA" d="M70,430 H1210 A10,10 0 0 1 1220,440 V500 A10,10 0 0 1 1210,510 H70 A10,10 0 0 1 60,500 V440 A10,10 0 0 1 70,430 Z" />
+  <text x="640" y="465" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-weight="bold" font-size="18" fill="#212121">趋势：从专用系统走向通用平台，硬件成本从百万级降至十万级</text>
+  <text x="640" y="492" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="15" fill="#757575">中美双引擎驱动，2025-2026 年进入密集产品化阶段</text>
+
+  
+  <text x="60" y="690" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#BDBDBD">08 / 13</text>
+</svg>
